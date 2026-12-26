@@ -1,0 +1,13 @@
+{
+  "versionCode": 4,
+  "versionName": "2.0.0",
+  "minSdk": 26,
+  "url": "https://github.com/Jownuer48/jnplay-drive-android/releases/download/v2.0.0/JN-PLAY-Drive-2.0.0.apk",
+  "size": 4393267,
+  "sha256": "fbda28fb9800ae184ee7370996c78936539bc9f294723da580ba4c123537f3f5",
+  "notes": {
+    "th": "รุ่นแรกสำหรับ Android Auto เปิดเว็บและดูวิดีโอบนจอรถตอนจอด ฟังเพลงจากคลังต่อได้ตอนรถวิ่ง",
+    "en": "The first version for Android Auto: websites and video on the car screen while parked, and your own music while driving."
+  },
+  "revoked": []
+}
