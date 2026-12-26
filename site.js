@@ -7,7 +7,7 @@ const baht = n => "฿" + n.toLocaleString("th-TH");
 
 get(base + "latest.json").then(app => {
   if (!app.url.startsWith("https://")) return;
-  all("download").forEach(a => { a.href = app.url; a.removeAttribute("aria-disabled"); a.textContent = "ดาวน์โหลด APK"; });
+  all("download").forEach(a => { a.href = app.url; });
   all("version").forEach(e => { e.textContent = "เวอร์ชัน " + app.versionName + " · " + (app.size / 1048576).toFixed(1) + " MB"; });
   all("sha").forEach(e => { e.textContent = app.sha256; e.closest("[hidden]")?.removeAttribute("hidden"); });
 }).catch(() => {});

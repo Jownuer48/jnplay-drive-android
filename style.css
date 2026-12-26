@@ -29,7 +29,6 @@ section, section.wrap { padding-top: 64px; }
 .hero .button { background: #fff; color: #b40a61; box-shadow: 0 10px 34px rgba(7, 20, 34, .35); }
 .button.quiet { background: var(--raised); color: var(--text); font-size: 17px; padding: 12px 24px; }
 .hero .button.clear { background: rgba(255, 255, 255, .14); color: #fff; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .55); font-size: 17px; padding: 12px 26px; margin-top: 16px; }
-.button[aria-disabled=true] { opacity: .75; pointer-events: none; }
 .hero .facts { font-size: 16px; color: #e4eeff; margin-top: 14px; }
 .screen { background: #0f243a; border: 1px solid rgba(181, 221, 241, .35); border-radius: 26px; padding: 12px; box-shadow: 0 26px 60px rgba(3, 10, 18, .5); }
 .screen img { display: block; width: 100%; height: auto; border-radius: 16px; }
