@@ -94,7 +94,7 @@ if (stay && "IntersectionObserver" in window) {
 const film = one("video[data-loop]"), still = one(".still"), net = navigator.connection || {};
 if (film && !matchMedia("(prefers-reduced-motion: reduce)").matches && !net.saveData && !/2g|3g/.test(net.effectiveType || "")) addEventListener("load", () => {
   const button = () => { still.classList.toggle("paused", film.paused); still.setAttribute("aria-label", film.paused ? "เล่นวิดีโอในภาพ" : "หยุดวิดีโอในภาพ"); };
-  let wanted = true; film.src = base + film.dataset.loop; film.onplaying = () => { film.classList.add("on"); still.hidden = false; button(); }; film.onpause = button;
+  let wanted = true; film.src = new URL(film.dataset.loop, base); film.onplaying = () => { film.classList.add("on"); still.hidden = false; button(); }; film.onpause = button;
   still.onclick = () => { wanted = film.paused; wanted ? film.play() : film.pause(); };
   new IntersectionObserver(([e]) => { if (!wanted) return; e.isIntersecting ? film.play().catch(() => {}) : film.pause(); }).observe(film);
 });

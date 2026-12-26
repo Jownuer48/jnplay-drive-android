@@ -1,13 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "2.0.1",
+  "versionCode": 6,
+  "versionName": "2.0.2",
   "minSdk": 26,
-  "url": "https://github.com/Jownuer48/jnplay-drive-android/releases/download/v2.0.1/JN-PLAY-Drive-2.0.1.apk",
+  "url": "https://github.com/Jownuer48/jnplay-drive-android/releases/download/v2.0.2/JN-PLAY-Drive-2.0.2.apk",
   "size": 4545931,
-  "sha256": "e36c74c62d2270f30f8b6c0610996d28380f9337719f83e84f080e5955930bfe",
+  "sha256": "5f6b9971c5d2276d71b03f2046d585c099ce908ef8f486058b5c5bbcde30bf81",
   "notes": {
-    "th": "เพิ่มตัวเช็กเวลาแอปไม่ขึ้นบนจอรถ อยู่ในหน้า “ดูในรถ” และแก้ภาพสอนที่ชี้ผิดช่อง",
-    "en": "Watch in Car can now find out why the app does not show in the car. One picture in the guide pointed at the wrong box and is corrected."
+    "th": "การ์ดอัปเดตไม่หายเมื่อปิดแอป หน้าจอเล็กอ่านง่ายขึ้น",
+    "en": "The update card stays after you close the app. Small screens are easier to read."
   },
   "revoked": []
 }
