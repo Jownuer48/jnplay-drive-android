@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ปลดล็อก Pro · JN-PLAY Drive</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1c5eb0">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="sky"><header class="wrap top"><a class="name" href="../"><img src="../img/icon.png" alt="" width="38" height="38">JN-PLAY Drive</a></header></div>
+<main class="wrap narrow page">
+  <div id="found" hidden>
+    <h1>โค้ด Pro ของคุณพร้อมแล้ว</h1>
+    <p class="muted">แตะปุ่มนี้ในมือถือเครื่องที่ส่งรหัสลูกค้ามาให้เรา</p>
+    <p style="margin-top:22px"><a id="open" class="button">เปิดแอปและปลดล็อก</a></p>
+    <div class="card" style="margin-top:28px">
+      <h3>แตะแล้วแอปไม่เปิด</h3>
+      <p class="muted">คัดลอกโค้ดนี้ เปิดแอป JN-PLAY Drive ไปที่หน้า Pro แล้ววางในช่อง “มีโค้ดแล้ว?”</p>
+      <p><code id="code"></code></p>
+      <p><button id="copy" class="button quiet">คัดลอกโค้ด</button></p>
+    </div>
+    <p class="muted" style="margin-top:20px">ยังไม่ได้ลงแอป <a href="../">โหลดที่หน้าแรก</a> แล้วกลับมาแตะลิงก์เดิมในแชต</p>
+  </div>
+  <div id="missing">
+    <h1>ลิงก์นี้ไม่มีโค้ด</h1>
+    <p>เปิดลิงก์จากข้อความที่เราส่งให้ในแชตอีกครั้ง หรือคัดลอกข้อความนั้นไปวางในแอปที่หน้า Pro</p>
+    <p><a class="button quiet" href="../help/">ดูวิธีใช้โค้ด</a></p>
+  </div>
+</main>
+<script>
+"use strict";
+// The code stays after the # sign, so it is never sent to the web server.
+const found = decodeURIComponent(location.hash).match(/JND1-[A-Za-z0-9_-]{106}/);
+if (found) {
+  const code = found[0], site = new URL("..", location.href).href;
+  document.getElementById("found").hidden = false;
+  document.getElementById("missing").hidden = true;
+  document.getElementById("code").textContent = code;
+  document.getElementById("open").href = /Android/.test(navigator.userAgent)
+    ? "intent://activate?code=" + code + "#Intent;scheme=jnplay;package=com.jnplay.carbrowser;S.browser_fallback_url=" + encodeURIComponent(site) + ";end"
+    : "jnplay://activate?code=" + code;
+  document.getElementById("copy").onclick = async e => { await navigator.clipboard.writeText(code); e.target.textContent = "คัดลอกแล้ว"; };
+}
+</script>
+</body>
+</html>

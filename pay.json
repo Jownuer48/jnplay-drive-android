@@ -1,0 +1,16 @@
+{
+  "open": false,
+  "plans": {
+    "weekly": 59,
+    "monthly": 99,
+    "lifetime": 219
+  },
+  "promptpay": "",
+  "name": "",
+  "bank": "",
+  "account": "",
+  "contact": {
+    "name": "LINE",
+    "url": ""
+  }
+}
