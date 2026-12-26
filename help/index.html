@@ -1,76 +1,105 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="th" data-page="help/">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ช่วยเหลือ · JN-PLAY Drive</title>
-<meta name="description" content="วิธีแก้ปัญหา JN-PLAY Drive ติดตั้งไม่ได้ ไม่เห็นไอคอนบนจอรถ ไม่มีเสียง และเรื่องโค้ด Pro">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#a6d1ff">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2350ab">
+<title>แก้ปัญหาการติดตั้งและจอรถ · JN-PLAY Drive</title>
+<meta name="description" content="วิธีแก้เมื่อติดตั้ง JN-PLAY Drive ไม่ได้ ไม่เห็นไอคอนบนจอรถ มีภาพไม่มีเสียง หรือเว็บไม่ยอมเล่น แยกตามยี่ห้อมือถือ">
+<!--head-->
+<link rel="canonical" href="https://jownuer48.github.io/jnplay-drive-android/help/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:site_name" content="JN-PLAY Drive">
+<meta property="og:title" content="แก้ปัญหาการติดตั้งและจอรถ · JN-PLAY Drive">
+<meta property="og:description" content="วิธีแก้เมื่อติดตั้ง JN-PLAY Drive ไม่ได้ ไม่เห็นไอคอนบนจอรถ มีภาพไม่มีเสียง หรือเว็บไม่ยอมเล่น แยกตามยี่ห้อมือถือ">
+<meta property="og:url" content="https://jownuer48.github.io/jnplay-drive-android/help/">
+<meta property="og:image" content="https://jownuer48.github.io/jnplay-drive-android/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#c5dbf2">
 <link rel="icon" href="../img/icon.png">
-<link rel="stylesheet" href="../glass.css">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="preload" href="../fonts/kanit-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../soft.css?0f3a1f98">
+<!--/head-->
 </head>
 <body>
+<!--bar-->
+<a class="skip" href="#main">ข้ามไปที่เนื้อหา</a>
 <header class="bar">
-  <a class="name" href="../"><img src="../img/icon.png" alt="" width="38" height="38"><span>JN-PLAY <em>Drive</em></span></a>
-  <nav><a href="../guide/">วิธีใช้งาน</a><a href="../#pro">ราคา</a><a href="../help/" aria-current="page">ช่วยเหลือ</a></nav>
+  <a class="name" href="../"><img src="../img/icon.png" alt="" width="42" height="42"><span>JN-PLAY Drive<small>ดูบนจอรถตอนจอด</small></span></a>
+  <nav class="links" aria-label="เมนู"><a href="../guide/">วิธีใช้งาน</a><a href="../#show">ทำอะไรได้</a><a href="../#pro">ราคา</a><a href="../help/" aria-current="page">ช่วยเหลือ</a></nav>
+  <a class="button warm" data-download href="https://github.com/Jownuer48/jnplay-drive-android/releases/latest">โหลดแอป</a>
+  <details class="menu"><summary aria-label="เมนู"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 8h14M5 16h14"/></svg></summary>
+    <nav aria-label="เมนู"><a href="../guide/">วิธีใช้งาน</a><a href="../#show">ทำอะไรได้</a><a href="../#pro">ราคา</a><a href="../help/" aria-current="page">ช่วยเหลือ</a><a href="../contact/">ติดต่อเรา</a></nav></details>
 </header>
-<main class="wrap narrow page">
-  <h1>ติดปัญหาตรงไหน</h1>
-  <p class="muted">ยังไม่เคยตั้งค่า <a href="../guide/">ดูวิดีโอและภาพทีละขั้น</a> ก่อนได้</p>
-
-  <section>
-    <h2>ติดตั้งไม่ได้</h2>
+<!--/bar-->
+<main id="main">
+<div class="top"><div class="wrap half">
+  <div><h1>ติดปัญหาตรงไหน</h1><p class="lead">แตะเรื่องที่เจอ มีวิธีแก้ให้ทีละข้อ ถ้ายังไม่เคย<span class="together">ตั้งค่า</span> <a href="../guide/">ดูวิดีโอและภาพทีละขั้น</a> ก่อนได้</p>
+    <nav class="jump" aria-label="เลือกเรื่อง"><a href="#t1"><span class="together">ติดตั้ง</span><span class="together">ไม่ได้</span></a><a href="#t2">ใช้<span class="together">บนจอรถ</span></a><a href="#t3">Pro และการโอนเงิน</a><a href="#t4">อัปเดตและ<span class="together">ลบแอป</span></a></nav></div>
+  <img src="../img/help.webp" width="800" height="600" alt="">
+</div></div>
+<div class="wrap narrow page">
+  <section id="t1">
+    <h2><span class="together">ติดตั้ง</span><span class="together">ไม่ได้</span></h2>
     <div class="list">
-    <details><summary>มือถือถามเรื่องแอปที่ไม่รู้จัก</summary><div><p>เป็นคำถามปกติของ Android เวลาลงแอปที่ไม่ได้มาจาก Play Store แตะ “การตั้งค่า” ในหน้าต่างนั้น เปิดสวิตช์ให้เบราว์เซอร์ที่คุณใช้โหลด แล้วกดย้อนกลับมาติดตั้งต่อ</p><p>ถ้าแตะลิงก์จาก LINE หรือ Facebook แล้วโหลดไม่ได้ ให้เปิดเว็บนี้ใน Chrome แทน</p></div></details>
-    <details id="samsung"><summary>Samsung</summary><div><p>Samsung เปิด “ตัวบล็อกอัตโนมัติ” (Auto Blocker) มาให้ตั้งแต่แรก ซึ่งจะกันทุกแอปที่ไม่ได้มาจากร้านค้า</p><ol><li>เปิด การตั้งค่า → ความปลอดภัยและความเป็นส่วนตัว → ตัวบล็อกอัตโนมัติ</li><li>ปิดสวิตช์</li><li>ติดตั้ง JN-PLAY Drive</li><li>เปิดสวิตช์กลับเหมือนเดิม เวลาอัปเดตครั้งหน้าค่อยปิดอีกครั้ง</li></ol></div></details>
-    <details><summary>Xiaomi, Redmi และ POCO</summary><div><p>ตอนติดตั้ง เครื่องจะสแกนไฟล์แล้วขึ้นหน้าเตือนหนึ่งครั้ง เลื่อนลงแล้วเลือกติดตั้งต่อ ถ้าปุ่มยังกดไม่ได้ ให้รอตัวเลขนับถอยหลังจนครบ</p></div></details>
-    <details><summary>OPPO, realme, OnePlus และ vivo</summary><div><p>เครื่องอาจขอรหัสล็อกหน้าจอหรือรหัสบัญชีของเครื่องก่อนลงแอปนอกร้านค้า ใส่แล้วติดตั้งต่อได้ รหัสนี้อยู่ในเครื่องคุณ เราไม่เห็น</p></div></details>
-    <details><summary>Huawei</summary><div><p>Huawei รุ่นที่ไม่มีบริการของ Google ใช้ Android Auto ไม่ได้ จึงเปิด JN-PLAY Drive บนจอรถไม่ได้ ถ้ารุ่นของคุณมี Google Play ให้ทำตามวิธีติดตั้งปกติ</p></div></details>
-    <details><summary>ขึ้นว่า “ไม่ได้ติดตั้งแอป”</summary><div><ul><li>เช็กว่ามีพื้นที่ว่างเหลือ แล้วลองโหลดไฟล์ใหม่อีกครั้ง</li><li>ถ้าเคยลงไฟล์จากที่อื่น ให้ลบแอปนั้นก่อน เพราะไฟล์ที่ไม่ใช่ของเราจะอัปเดตทับกันไม่ได้</li><li>มือถือต้องเป็น Android 8 ขึ้นไป</li></ul></div></details>
+    <details><summary><span class="together">มือถือ</span>ถามเรื่องแอปที่<span class="together">ไม่รู้จัก</span></summary><div><p>เป็นคำถามปกติของ Android เวลาลงแอปที่<span class="together">ไม่ได้</span>มาจาก Play Store แตะ “<span class="together">การตั้งค่า</span>” ในหน้าต่างนั้น เปิดสวิตช์ให้เบราว์เซอร์ที่คุณใช้โหลด แล้วกดย้อนกลับมา<span class="together">ติดตั้ง</span>ต่อ</p><p>ถ้าแตะลิงก์จาก LINE หรือ Facebook แล้วโหลด<span class="together">ไม่ได้</span> ให้เปิดเว็บนี้ใน Chrome แทน</p></div></details>
+    <details id="samsung"><summary>Samsung</summary><div><p>Samsung เปิด “<span class="together">ตัวบล็อกอัตโนมัติ</span>” (Auto Blocker) มาให้ตั้งแต่แรก ซึ่งจะกันทุกแอปที่<span class="together">ไม่ได้</span>มาจากร้านค้า</p><ol><li>เปิด <span class="together">การตั้งค่า</span> → ความปลอดภัยและ<span class="together">ความเป็นส่วนตัว</span> → <span class="together">ตัวบล็อกอัตโนมัติ</span></li><li>ปิดสวิตช์</li><li><span class="together">ติดตั้ง</span> JN-PLAY Drive</li><li>เปิดสวิตช์กลับเหมือนเดิม เวลาอัปเดตครั้งหน้าค่อยปิด<span class="together">อีกครั้ง</span></li></ol></div></details>
+    <details><summary>Xiaomi, Redmi และ POCO</summary><div><p>ตอน<span class="together">ติดตั้ง</span> เครื่องจะสแกนไฟล์แล้วขึ้นหน้าเตือนหนึ่งครั้ง เลื่อนลงแล้วเลือก<span class="together">ติดตั้ง</span>ต่อ ถ้าปุ่มยังกด<span class="together">ไม่ได้</span> ให้รอตัวเลขนับถอยหลังจนครบ</p></div></details>
+    <details><summary>OPPO, realme, OnePlus และ vivo</summary><div><p>เครื่องอาจขอรหัสล็อก<span class="together">หน้าจอ</span>หรือรหัสบัญชีของเครื่องก่อนลงแอปนอกร้านค้า ใส่แล้ว<span class="together">ติดตั้ง</span>ต่อได้ รหัสนี้อยู่ในเครื่องคุณ เรา<span class="together">ไม่เห็น</span></p></div></details>
+    <details><summary>Huawei</summary><div><p>Huawei รุ่นที่<span class="together">ไม่มี</span>บริการของ Google ใช้ Android Auto <span class="together">ไม่ได้</span> จึงเปิด JN-PLAY Drive <span class="together">บนจอรถ</span><span class="together">ไม่ได้</span> ถ้ารุ่นของคุณมี Google Play ให้ทำตามวิธี<span class="together">ติดตั้ง</span>ปกติ</p></div></details>
+    <details><summary>ขึ้นว่า “<span class="together">ไม่ได้</span><span class="together">ติดตั้ง</span>แอป”</summary><div><ul><li>เช็กว่ามีพื้นที่ว่างเหลือ แล้วลองโหลดไฟล์ใหม่<span class="together">อีกครั้ง</span></li><li>ถ้าเคยลงไฟล์จากที่อื่น ให้<span class="together">ลบแอป</span>นั้นก่อน เพราะไฟล์ที่ไม่ใช่ของเราจะอัปเดตทับกัน<span class="together">ไม่ได้</span></li><li><span class="together">มือถือ</span>ต้องเป็น Android 8 ขึ้นไป</li></ul></div></details>
     </div>
   </section>
-
-  <section>
-    <h2>ใช้บนจอรถ</h2>
+  <section id="t2">
+    <h2>ใช้<span class="together">บนจอรถ</span></h2>
     <div class="list">
-    <details id="icon"><summary>ไม่เห็นไอคอน JN-PLAY Drive บนจอรถ</summary><div><ol><li>เช็กว่ามือถือเป็น Android 15 ขึ้นไป ต่ำกว่านี้ จอรถจะมีแค่ JN-PLAY Audio สำหรับฟังเพลง</li><li>เช็กว่าติ๊ก “แหล่งที่มาที่ไม่รู้จัก” ใน “การตั้งค่าสำหรับนักพัฒนา” ของ Android Auto แล้ว <a href="../guide/#auto">ดูภาพ</a></li><li>ในการตั้งค่า Android Auto เปิด “ปรับแต่ง Launcher” แล้วติ๊ก JN-PLAY Drive</li><li>ถอดสายหรือตัดการเชื่อมต่อ แล้วต่อใหม่ตอนจอดรถ</li><li>ถ้ายังไม่ขึ้น อัปเดตแอป Android Auto แล้วรีสตาร์ทมือถือหนึ่งครั้ง</li></ol><p>ในแอปมีหน้า “ดูในรถ” ที่เช็กเรื่องเหล่านี้ให้ และมีปุ่มพาไปเปิดการตั้งค่า</p></div></details>
-    <details><summary>แตะไอคอนแล้วเปิดไม่ได้ หรือภาพหายไป</summary><div><p>Android Auto เปิดแอปนี้ได้เฉพาะตอนจอดรถ เข้าเกียร์ P หรือดึงเบรกมือแล้วลองใหม่ ถ้าออกรถอยู่ ภาพจะหายเองและเสียงเล่นต่อ จอดแล้วเปิดกลับมาดูต่อได้</p></div></details>
+    <details id="icon"><summary><span class="together">ไม่เห็น</span>ไอคอน JN-PLAY Drive <span class="together">บนจอรถ</span></summary><div><ol><li>เช็กว่า<span class="together">มือถือ</span>เป็น Android 15 ขึ้นไป ต่ำกว่านี้ <span class="together">จอรถ</span>จะมีแค่ JN-PLAY Audio สำหรับฟังเพลง</li><li>เช็กว่าติ๊ก “<span class="together">แหล่งที่มา</span>ที่<span class="together">ไม่รู้จัก</span>” ใน “<span class="together">การตั้งค่า</span>สำหรับ<span class="together">นักพัฒนา</span>” ของ Android Auto แล้ว <a href="../guide/#auto">ดูภาพ</a></li><li>ใน<span class="together">การตั้งค่า</span> Android Auto เปิด “ปรับแต่ง Launcher” แล้วติ๊ก JN-PLAY Drive</li><li>ถอดสายหรือตัดการเชื่อมต่อ แล้วต่อใหม่<span class="together">ตอนจอดรถ</span></li><li>ถ้ายัง<span class="together">ไม่ขึ้น</span> อัปเดตแอป Android Auto แล้วรีสตาร์ท<span class="together">มือถือ</span>หนึ่งครั้ง</li></ol><p>ในแอปมีหน้า “ดูในรถ” ที่เช็กเรื่องเหล่านี้ให้ และมีปุ่มพาไปเปิด<span class="together">การตั้งค่า</span></p></div></details>
+    <details><summary>แตะไอคอนแล้วเปิด<span class="together">ไม่ได้</span> หรือภาพหายไป</summary><div><p>Android Auto เปิดแอปนี้ได้เฉพาะ<span class="together">ตอนจอดรถ</span> เข้าเกียร์ P หรือดึงเบรกมือแล้วลองใหม่ ถ้าออกรถอยู่ ภาพจะหายเองและเสียงเล่นต่อ จอดแล้วเปิดกลับมาดูต่อได้</p></div></details>
     <details><summary>แตะปุ่มแถวบนสุดแล้วไม่ติด</summary><div><p>ตอนเพิ่งเปิดแอป Android Auto จะโชว์แถบของตัวเองทับแถวบนสุดราว 5 วินาที รอให้แถบหายก่อนแล้วแตะใหม่</p></div></details>
-    <details><summary>อยากเปลี่ยนเพลงตอนรถวิ่ง</summary><div><p>เลือกเพลงจากคลังไว้ก่อนออกรถ ตอนรถวิ่งใช้ปุ่มเพลงถัดไปและเพลงก่อนหน้าบนพวงมาลัยได้ เพลงจะไล่ตามเพลย์ลิสต์เดียวกัน</p></div></details>
-    <details><summary>มีภาพแต่ไม่มีเสียง</summary><div><ul><li>เพิ่มเสียงที่รถ แล้วเช็กว่ารถเลือกแหล่งเสียงเป็น Android Auto</li><li>แตะวิดีโอหนึ่งครั้ง บางเว็บปิดเสียงไว้จนกว่าจะแตะ</li><li>ปิดแอปเพลงอื่นที่กำลังเล่นอยู่</li></ul></div></details>
-    <details><summary>เว็บขึ้นจอดำหรือไม่ยอมเล่น</summary><div><p>เว็บที่ล็อกลิขสิทธิ์วิดีโอ เช่น Netflix และ Disney+ อาจเล่นบนจอรถไม่ได้ ถ้าเป็นเว็บทั่วไป แตะโหลดใหม่ หรือลองเปิดเว็บเดียวกันในหน้าเบราว์เซอร์บนมือถือก่อน ถ้าไม่ได้ทั้งสองที่ แปลว่าเว็บนั้นไม่รองรับ</p></div></details>
-    <details><summary>ตัวหนังสือเล็กหรือใหญ่เกินไป</summary><div><p>เปิดแอปบนมือถือ ไปที่ ตั้งค่า → ขนาด UI แล้วปรับแถว “บนจอรถ” จอรถเปลี่ยนตามทันที</p></div></details>
+    <details><summary>อยากเปลี่ยนเพลงตอน<span class="together">รถวิ่ง</span></summary><div><p>เลือกเพลงจากคลังไว้ก่อนออกรถ ตอน<span class="together">รถวิ่ง</span>ใช้ปุ่มเพลงถัดไปและเพลงก่อนหน้าบน<span class="together">พวงมาลัย</span>ได้ เพลงจะไล่ตาม<span class="together">เพลย์ลิสต์</span>เดียวกัน</p></div></details>
+    <details><summary>มีภาพแต่<span class="together">ไม่มี</span>เสียง</summary><div><ul><li>เพิ่มเสียงที่รถ แล้วเช็กว่ารถเลือกแหล่งเสียงเป็น Android Auto</li><li>แตะวิดีโอหนึ่งครั้ง บางเว็บปิดเสียงไว้จนกว่าจะแตะ</li><li>ปิดแอปเพลงอื่นที่กำลังเล่นอยู่</li></ul></div></details>
+    <details><summary>เว็บขึ้นจอดำหรือไม่ยอมเล่น</summary><div><p>เว็บที่ล็อกลิขสิทธิ์วิดีโอ เช่น Netflix และ Disney+ อาจเล่น<span class="together">บนจอรถ</span><span class="together">ไม่ได้</span> ถ้าเป็นเว็บทั่วไป แตะโหลดใหม่ หรือลองเปิดเว็บเดียวกันในหน้าเบราว์เซอร์บน<span class="together">มือถือ</span>ก่อน ถ้า<span class="together">ไม่ได้</span>ทั้งสองที่ แปลว่าเว็บนั้นไม่รองรับ</p></div></details>
+    <details><summary>ตัวหนังสือเล็กหรือใหญ่เกินไป</summary><div><p>เปิดแอปบน<span class="together">มือถือ</span> ไปที่ <span class="together">ตั้งค่า</span> → ขนาด UI แล้วปรับแถว “<span class="together">บนจอรถ</span>” <span class="together">จอรถ</span>เปลี่ยนตามทันที</p></div></details>
     </div>
   </section>
-
-  <section>
+  <section id="t3">
     <h2>Pro และการโอนเงิน</h2>
     <div class="list">
-    <details><summary>โอนแล้วต้องทำอะไรต่อ</summary><div><p>ในแอปที่หน้า Pro แตะปุ่มส่งสลิป แอปจะคัดลอกรหัสลูกค้าของคุณให้ วางข้อความนั้นในแชตพร้อมรูปสลิป เราตรวจแล้วจะส่งโค้ดกลับไปในแชตเดียวกัน</p></div></details>
-    <details><summary>แตะลิงก์ในแชตแล้วแอปไม่เปิด</summary><div><p>คัดลอกข้อความที่เราส่งให้ทั้งหมด เปิดแอป ไปที่หน้า Pro ช่อง “มีโค้ดแล้ว?” แตะ “วาง” แล้วแตะ “ปลดล็อก Pro” ไม่ต้องตัดเอาเฉพาะโค้ด แอปหาให้เอง</p></div></details>
-    <details><summary>ขึ้นว่าโค้ดเป็นของมือถือเครื่องอื่น</summary><div><p>โค้ดหนึ่งใบใช้ได้กับมือถือเครื่องเดียว ถ้าเปลี่ยนเครื่องหรือล้างเครื่องใหม่ รหัสลูกค้าจะเปลี่ยน ส่งรหัสใหม่มาในแชตเดิม เราย้ายสิทธิ์ที่เหลือให้</p></div></details>
+    <details><summary>โอนแล้วต้องทำอะไรต่อ</summary><div><p>ในแอปที่หน้า Pro แตะปุ่มส่งสลิป แอปจะคัดลอกรหัสลูกค้าของคุณให้ วาง<span class="together">ข้อความ</span>นั้นใน<span class="together">แชต</span>พร้อมรูปสลิป เราตรวจแล้วจะส่งโค้ดกลับไปใน<span class="together">แชต</span>เดียวกัน</p></div></details>
+    <details><summary>แตะลิงก์ใน<span class="together">แชต</span>แล้วแอปไม่เปิด</summary><div><p>คัดลอก<span class="together">ข้อความ</span>ที่เราส่งให้ทั้งหมด เปิดแอป ไปที่หน้า Pro ช่อง “มีโค้ดแล้ว?” แตะ “วาง” แล้วแตะ “<span class="together">ปลดล็อก</span> Pro” <span class="together">ไม่ต้อง</span>ตัดเอาเฉพาะโค้ด แอปหาให้เอง</p></div></details>
+    <details><summary>ขึ้นว่าโค้ดเป็นของ<span class="together">มือถือ</span>เครื่องอื่น</summary><div><p>โค้ดหนึ่งใบใช้ได้กับ<span class="together">มือถือ</span>เครื่องเดียว ถ้าเปลี่ยนเครื่องหรือล้างเครื่องใหม่ รหัสลูกค้าจะเปลี่ยน ส่งรหัสใหม่มาใน<span class="together">แชต</span>เดิม เราย้ายสิทธิ์ที่เหลือให้</p></div></details>
     <details><summary>ต่ออายุก่อนหมดได้ไหม</summary><div><p>ได้ วันที่เหลืออยู่จะบวกต่อให้ ไม่หาย</p></div></details>
     </div>
   </section>
-
-  <section>
-    <h2>อัปเดตและลบแอป</h2>
+  <section id="t4">
+    <h2>อัปเดตและ<span class="together">ลบแอป</span></h2>
     <div class="list">
-    <details><summary>อัปเดตยังไง</summary><div><p>พอมีเวอร์ชันใหม่ แอปจะขึ้นการ์ดให้แตะ “อัปเดตเลย” ครั้งแรก Android จะให้เปิดสวิตช์อนุญาต เปิดแล้วกดย้อนกลับ แอปจะอัปเดตต่อให้เอง ข้อมูลและ Pro อยู่ครบ</p><p>หรือโหลดไฟล์ใหม่จาก<a href="../">หน้าแรก</a>แล้วติดตั้งทับก็ได้</p></div></details>
-    <details><summary>ลบแอปแล้ว Pro อยู่ไหม</summary><div><p>ลงใหม่ในเครื่องเดิมแล้วใช้โค้ดเดิมได้ เก็บข้อความในแชตไว้</p></div></details>
+    <details><summary>อัปเดตยังไง</summary><div><p>พอมีเวอร์ชันใหม่ แอปจะขึ้นการ์ดให้แตะ “อัปเดตเลย” <span class="together">ครั้งแรก</span> Android จะให้เปิดสวิตช์อนุญาต เปิดแล้วกดย้อนกลับ แอปจะอัปเดตต่อให้เอง <span class="together">ข้อมูล</span>และ Pro อยู่ครบ</p><p>หรือโหลดไฟล์ใหม่จาก<a href="../"><span class="together">หน้าแรก</span></a>แล้ว<span class="together">ติดตั้ง</span>ทับก็ได้</p></div></details>
+    <details><summary><span class="together">ลบแอป</span>แล้ว Pro อยู่ไหม</summary><div><p>ลงใหม่ใน<span class="together">เครื่องเดิม</span>แล้วใช้โค้ดเดิมได้ เก็บ<span class="together">ข้อความ</span>ใน<span class="together">แชต</span>ไว้</p></div></details>
     </div>
   </section>
-
-  <section data-reach hidden>
-    <h2>ยังไม่หาย</h2>
-    <p>ส่งรุ่นมือถือ เวอร์ชัน Android รุ่นรถหรือจอ และรูปหน้าจอที่เจอปัญหามาให้เรา</p>
-    <p><a class="button quiet" data-contact hidden></a></p>
+  <section>
+    <div class="card"><h2>ยังไม่หาย</h2>
+    <p>ส่งรุ่น<span class="together">มือถือ</span> เวอร์ชัน Android รุ่นรถหรือจอ และรูป<span class="together">หน้าจอ</span>ที่เจอปัญหามาให้เรา</p>
+    <p><a class="button" href="../contact/">ติดต่อเรา</a></p></div>
   </section>
+</div>
 </main>
-<footer><div class="wrap"><nav><a href="../">หน้าแรก</a><a href="../guide/">วิธีใช้งาน</a><a href="../policy/">นโยบายและความเป็นส่วนตัว</a></nav></div></footer>
-<script src="../site.js"></script>
-<script>if (location.hash) { const d = document.querySelector(location.hash); if (d && d.tagName === "DETAILS") d.open = true; }</script>
+<!--foot-->
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="name" href="../"><img src="../img/icon.png" alt="" width="42" height="42"><span>JN-PLAY Drive</span></a>
+      <p>เปิดเว็บและดูวิดีโอบนจอ Android Auto ตอนจอดรถ</p></div>
+    <nav aria-label="การใช้งาน"><h2>การใช้งาน</h2><a href="../guide/#install">ติดตั้งและตั้งค่า</a><a href="../guide/#car">ใช้บนจอรถ</a><a href="../guide/#add">เพิ่มวิดีโอ เพลง และเว็บ</a></nav>
+    <nav aria-label="ช่วยเหลือ"><h2>ช่วยเหลือ</h2><a href="../help/">แก้ปัญหา</a><a href="../contact/">ติดต่อเรา</a><a href="../policy/">นโยบายและความเป็นส่วนตัว</a></nav>
+  </div>
+  <p class="fine">JN-PLAY Drive เป็นแอปอิสระ ไม่ได้เป็นของหรือเกี่ยวข้องกับ Google YouTube หรือบริการอื่นที่เปิดผ่านแอป ภาพยนตร์ในภาพและวิดีโอตัวอย่าง: Big Buck Bunny © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+</div></footer>
+<!--/foot-->
+<script src="../site.js?dfae2a37"></script>
 </body>
 </html>

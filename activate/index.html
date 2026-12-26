@@ -1,40 +1,64 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="th" data-page="activate/">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ปลดล็อก Pro · JN-PLAY Drive</title>
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#a6d1ff">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2350ab">
+<!--head-->
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#c5dbf2">
 <link rel="icon" href="../img/icon.png">
-<link rel="stylesheet" href="../glass.css">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="preload" href="../fonts/kanit-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../soft.css?0f3a1f98">
+<!--/head-->
 </head>
 <body>
+<!--bar-->
+<a class="skip" href="#main">ข้ามไปที่เนื้อหา</a>
 <header class="bar">
-  <a class="name" href="../"><img src="../img/icon.png" alt="" width="38" height="38"><span>JN-PLAY <em>Drive</em></span></a>
+  <a class="name" href="../"><img src="../img/icon.png" alt="" width="42" height="42"><span>JN-PLAY Drive<small>ดูบนจอรถตอนจอด</small></span></a>
+  <nav class="links" aria-label="เมนู"><a href="../guide/">วิธีใช้งาน</a><a href="../#show">ทำอะไรได้</a><a href="../#pro">ราคา</a><a href="../help/">ช่วยเหลือ</a></nav>
+  <a class="button warm" data-download href="https://github.com/Jownuer48/jnplay-drive-android/releases/latest">โหลดแอป</a>
+  <details class="menu"><summary aria-label="เมนู"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 8h14M5 16h14"/></svg></summary>
+    <nav aria-label="เมนู"><a href="../guide/">วิธีใช้งาน</a><a href="../#show">ทำอะไรได้</a><a href="../#pro">ราคา</a><a href="../help/">ช่วยเหลือ</a><a href="../contact/">ติดต่อเรา</a></nav></details>
 </header>
-<main class="wrap narrow page">
+<!--/bar-->
+<main id="main">
+<div class="top"><div class="wrap narrow">
   <div id="found" hidden>
-    <h1>โค้ด Pro ของคุณพร้อมแล้ว</h1>
-    <p class="muted">แตะปุ่มนี้ในมือถือเครื่องที่ส่งรหัสลูกค้ามาให้เรา</p>
-    <p style="margin-top:22px"><a id="open" class="button">เปิดแอปและปลดล็อก</a></p>
-    <div class="card" style="margin-top:28px">
-      <h3>แตะแล้วแอปไม่เปิด</h3>
-      <p class="muted">คัดลอกโค้ดนี้ เปิดแอป JN-PLAY Drive ไปที่หน้า Pro แล้ววางในช่อง “มีโค้ดแล้ว?”</p>
+    <h1>โค้ด Pro <span class="together">ของคุณ</span><span class="together">พร้อมแล้ว</span></h1>
+    <p class="lead">แตะปุ่มนี้ใน<span class="together">มือถือ</span>เครื่องที่ส่งรหัสลูกค้ามาให้เรา</p>
+    <p class="after"><a id="open" class="button">เปิดแอปและปลดล็อก</a></p>
+    <div class="card after">
+      <h2>แตะแล้วแอปไม่เปิด</h2>
+      <p>คัดลอกโค้ดนี้ เปิดแอป JN-PLAY Drive ไปที่หน้า Pro แล้ววางในช่อง “มีโค้ดแล้ว?”</p>
       <p><code id="code"></code></p>
       <p><button id="copy" class="button quiet">คัดลอกโค้ด</button></p>
     </div>
-    <p class="muted" style="margin-top:20px">ยังไม่ได้ลงแอป <a href="../">โหลดที่หน้าแรก</a> แล้วกลับมาแตะลิงก์เดิมในแชต</p>
+    <p class="muted after">ยัง<span class="together">ไม่ได้</span>ลงแอป <a href="../">โหลดที่<span class="together">หน้าแรก</span></a> แล้วกลับมาแตะลิงก์เดิมใน<span class="together">แชต</span></p>
   </div>
   <div id="missing">
-    <h1>ลิงก์นี้ไม่มีโค้ด</h1>
-    <p>เปิดลิงก์จากข้อความที่เราส่งให้ในแชตอีกครั้ง หรือคัดลอกข้อความนั้นไปวางในแอปที่หน้า Pro</p>
-    <p><a class="button quiet" href="../help/">ดูวิธีใช้โค้ด</a></p>
+    <h1>ลิงก์นี้<span class="together">ไม่มี</span>โค้ด</h1>
+    <p class="lead">เปิดลิงก์จาก<span class="together">ข้อความ</span>ที่เราส่งให้ใน<span class="together">แชต</span><span class="together">อีกครั้ง</span> หรือคัดลอก<span class="together">ข้อความ</span>นั้นไปวางในแอปที่หน้า Pro</p>
+    <p class="after"><a class="button quiet" href="../help/#t3">ดูวิธีใช้โค้ด</a></p>
   </div>
+</div></div>
 </main>
+<!--foot-->
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="name" href="../"><img src="../img/icon.png" alt="" width="42" height="42"><span>JN-PLAY Drive</span></a>
+      <p>เปิดเว็บและดูวิดีโอบนจอ Android Auto ตอนจอดรถ</p></div>
+    <nav aria-label="การใช้งาน"><h2>การใช้งาน</h2><a href="../guide/#install">ติดตั้งและตั้งค่า</a><a href="../guide/#car">ใช้บนจอรถ</a><a href="../guide/#add">เพิ่มวิดีโอ เพลง และเว็บ</a></nav>
+    <nav aria-label="ช่วยเหลือ"><h2>ช่วยเหลือ</h2><a href="../help/">แก้ปัญหา</a><a href="../contact/">ติดต่อเรา</a><a href="../policy/">นโยบายและความเป็นส่วนตัว</a></nav>
+  </div>
+  <p class="fine">JN-PLAY Drive เป็นแอปอิสระ ไม่ได้เป็นของหรือเกี่ยวข้องกับ Google YouTube หรือบริการอื่นที่เปิดผ่านแอป ภาพยนตร์ในภาพและวิดีโอตัวอย่าง: Big Buck Bunny © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+</div></footer>
+<!--/foot-->
+<script src="../site.js?dfae2a37"></script>
 <script>
 "use strict";
 // The code stays after the # sign, so it is never sent to the web server.

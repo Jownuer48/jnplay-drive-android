@@ -1,122 +1,215 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="th" data-page="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JN-PLAY Drive สำหรับ Android Auto</title>
-<meta name="description" content="เปิด YouTube ทีวีสด และเว็บที่ใช้ประจำบนจอ Android Auto ตอนจอดรถ โหลดไฟล์ APK และดูวิธีติดตั้งได้ที่นี่">
-<meta property="og:title" content="JN-PLAY Drive สำหรับ Android Auto">
-<meta property="og:description" content="ดูวิดีโอและเปิดเว็บบนจอรถ Android Auto ตอนจอดรถ">
+<title>JN-PLAY Drive ดูวิดีโอบนจอ Android Auto ตอนจอดรถ</title>
+<meta name="description" content="แอป Android ใช้ฟรี เปิด YouTube ทีวีสด และเว็บที่ใช้ประจำบนจอ Android Auto ตอนจอดรถ โหลดไฟล์ APK พร้อมภาพสอนติดตั้งทีละขั้น">
+<!--head-->
+<link rel="canonical" href="https://jownuer48.github.io/jnplay-drive-android/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta property="og:site_name" content="JN-PLAY Drive">
+<meta property="og:title" content="JN-PLAY Drive ดูวิดีโอบนจอ Android Auto ตอนจอดรถ">
+<meta property="og:description" content="แอป Android ใช้ฟรี เปิด YouTube ทีวีสด และเว็บที่ใช้ประจำบนจอ Android Auto ตอนจอดรถ โหลดไฟล์ APK พร้อมภาพสอนติดตั้งทีละขั้น">
+<meta property="og:url" content="https://jownuer48.github.io/jnplay-drive-android/">
 <meta property="og:image" content="https://jownuer48.github.io/jnplay-drive-android/img/share.jpg">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#a6d1ff">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2350ab">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#c5dbf2">
 <link rel="icon" href="img/icon.png">
-<link rel="stylesheet" href="glass.css">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/kanit-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="soft.css?0f3a1f98">
+<!--/head-->
 </head>
 <body>
+<!--bar-->
+<a class="skip" href="#main">ข้ามไปที่เนื้อหา</a>
 <header class="bar">
-  <a class="name" href="./"><img src="img/icon.png" alt="" width="38" height="38"><span>JN-PLAY <em>Drive</em></span></a>
-  <nav><a href="guide/">วิธีใช้งาน</a><a href="#pro">ราคา</a><a href="help/">ช่วยเหลือ</a></nav>
+  <a class="name" href="./"><img src="img/icon.png" alt="" width="42" height="42"><span>JN-PLAY Drive<small>ดูบนจอรถตอนจอด</small></span></a>
+  <nav class="links" aria-label="เมนู"><a href="guide/">วิธีใช้งาน</a><a href="#show">ทำอะไรได้</a><a href="#pro">ราคา</a><a href="help/">ช่วยเหลือ</a></nav>
+  <a class="button warm" data-download href="https://github.com/Jownuer48/jnplay-drive-android/releases/latest">โหลดแอป</a>
+  <details class="menu"><summary aria-label="เมนู"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 8h14M5 16h14"/></svg></summary>
+    <nav aria-label="เมนู"><a href="guide/">วิธีใช้งาน</a><a href="#show">ทำอะไรได้</a><a href="#pro">ราคา</a><a href="help/">ช่วยเหลือ</a><a href="contact/">ติดต่อเรา</a></nav></details>
 </header>
-<div class="wrap hero">
-  <div class="app"><img src="img/icon.png" alt="" width="92" height="92"><span>JN-PLAY <em>Drive</em></span></div>
-  <h1>ดูวิดีโอและเปิดเว็บ<span class="together">บนจอ Android Auto</span> <span class="together">ตอนจอดรถ</span></h1>
-  <p class="lead">เปิด YouTube ทีวีสด และเว็บที่ใช้ประจำบนจอรถได้เลย พอรถออกตัว Android Auto จะปิดภาพให้เอง ส่วนเสียงฟังต่อได้</p>
-  <div class="go">
-    <a class="button" data-download href="https://github.com/Jownuer48/jnplay-drive-android/releases/latest">ดาวน์โหลด APK</a>
-    <a class="button clear" href="guide/">ดูวิดีโอสอนติดตั้งและใช้งาน</a>
-  </div>
-  <p class="facts"><span data-version></span><br>ดูเว็บและวิดีโอบนจอรถได้กับ Android 15 ขึ้นไป</p>
-  <div class="screen"><img src="img/car-video.webp" width="1600" height="912" alt="หน้าจอรถเปิดวิดีโอ YouTube ในแอป JN-PLAY Drive"></div>
-</div>
-<main>
-<div class="wrap after-hero">
-  <h2>ทำอะไรบนจอรถได้บ้าง</h2>
-  <article class="feature">
-    <div class="screen"><img src="img/car-home.webp" width="1600" height="912" loading="lazy" alt="หน้าบริการบนจอรถ มี YouTube TikTok Twitch Kick CH3Plus และ TrueID TV"></div>
-    <div><h3>เว็บประจำอยู่หน้าแรก</h3><p class="muted">แตะครั้งเดียวเปิดได้เลย ปักหมุดเว็บที่ใช้บ่อยไว้ด้านบน หรือเพิ่มเว็บของคุณเองก็ได้</p></div>
-  </article>
-  <article class="feature">
-    <div class="screen"><img src="img/car-keyboard.webp" width="1600" height="912" loading="lazy" alt="แป้นพิมพ์ภาษาไทยบนจอรถ"></div>
-    <div><h3>พิมพ์ไทยบนจอรถ</h3><p class="muted">มีแป้นพิมพ์ไทยและอังกฤษในแอป ค้นหาวิดีโอหรือกรอกข้อมูลในเว็บได้โดยไม่ต้องหยิบมือถือ</p></div>
-  </article>
-  <article class="feature">
-    <div class="screen"><img src="img/car-library.webp" width="1600" height="912" loading="lazy" alt="คลังวิดีโอและเพลงบนจอรถ"></div>
-    <div><h3>เปิดไฟล์และเพลย์ลิสต์ของคุณ</h3><p class="muted">วิดีโอ เพลง และลิงก์ M3U ที่เพิ่มไว้ในมือถือ ขึ้นมาให้เลือกบนจอรถเอง</p></div>
-  </article>
-</div>
+<!--/bar-->
+<main id="main">
 
-<section class="wrap" id="learn">
-  <h2>วิดีโอสอน</h2>
-  <p class="muted">แต่ละเรื่องมีภาพทีละขั้นให้ทำตามด้วย</p>
-  <div class="lessons">
-    <a href="guide/#install"><span class="pic"><img src="img/learn-install.webp" width="720" height="640" loading="lazy" alt=""></span><strong>ติดตั้งและตั้งค่าครั้งแรก</strong><small>1:16 นาที · ทำครั้งเดียว</small></a>
-    <a href="guide/#car"><span class="pic"><img src="img/learn-car.webp" width="720" height="640" loading="lazy" alt=""></span><strong>ใช้งานบนจอรถ</strong><small>1:07 นาที · เปิดเว็บ พิมพ์ไทย ดูเต็มจอ</small></a>
-    <a href="guide/#add"><span class="pic"><img src="img/learn-add.webp" width="720" height="640" loading="lazy" alt=""></span><strong>เพิ่มวิดีโอ เพลง และเว็บ</strong><small>43 วินาที · เตรียมในมือถือก่อนขึ้นรถ</small></a>
+<section class="hero">
+  <div class="view">
+    <picture>
+      <source media="(max-width: 699px)" srcset="img/hero-s.webp" width="1080" height="1135">
+      <source media="(min-width: 1500px), (min-width: 1000px) and (min-resolution: 1.5dppx)" srcset="img/hero.webp" width="2560" height="1529">
+      <img src="img/hero-m.webp" width="1600" height="956" fetchpriority="high" alt="มองจากเบาะในรถที่จอดอยู่ จอกลางรถเปิดวิดีโอผ่าน JN-PLAY Drive">
+    </picture>
+    <video data-loop="img/hero.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
   </div>
+  <div class="wrap words">
+    <p class="tag"><b>Android Auto</b>ไม่ต้องซื้อกล่องเพิ่ม</p>
+    <h1><span class="together">จอดรถ</span>แล้ว<em>ดูวิดีโอ<span class="together">บนจอรถ</span><span class="together">ได้เลย</span></em></h1>
+    <p class="lead">เปิด YouTube ทีวีสด และเว็บที่ใช้ประจำ<span class="together">บนจอรถ</span> <span class="together">พอรถออกตัว</span> ภาพจะปิดเอง เหลือเสียงให้ฟังต่อ</p>
+    <p class="go">
+      <a class="button" data-download id="get" href="https://github.com/Jownuer48/jnplay-drive-android/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>ดาวน์โหลด APK</a>
+      <a class="more" href="guide/">ดูวิธีติดตั้ง<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </p>
+    <p class="facts"><span data-version></span>ดู<span class="together">บนจอรถ</span>ได้กับ <span class="together">Android 15 ขึ้นไป</span></p>
+    <p class="facts" data-inside hidden>ถ้าแตะแล้วไม่โหลด ให้แตะ ⋮ มุมขวาบน แล้วเลือกเปิดใน Chrome</p>
+  </div>
+  <p class="note"><span>ในรถเป็นภาพจำลอง <span class="together">บนจอเป็นภาพจากแอปจริง</span></span><button class="still" type="button" hidden aria-label="หยุดวิดีโอในภาพ"></button></p>
 </section>
 
-<section class="wrap narrow">
-  <h2>เช็กก่อนโหลด</h2>
-  <ul class="checks">
-    <li>มือถือเป็น Android 15 ขึ้นไป ดูได้ที่ การตั้งค่า → เกี่ยวกับโทรศัพท์</li>
-    <li>รถหรือจอรองรับ Android Auto ใช้ได้ทั้งแบบต่อสายและไร้สาย</li>
-    <li>มือถือมี Google Play และแอป Android Auto รุ่นล่าสุด</li>
+<section class="after-hero">
+  <ul class="wrap quick">
+    <li><strong>ฟรีวันละ <span data-minutes>60</span> นาที</strong>สำหรับเปิดเว็บและวิดีโอ<span class="together">บนจอรถ</span></li>
+    <li><strong><span class="together">ไม่ต้อง</span>สมัครบัญชี</strong><span class="together">ติดตั้ง</span>แล้วใช้<span class="together">ได้เลย</span></li>
+    <li><strong>แอป<span class="together">ไม่มี</span>โฆษณา</strong>โฆษณาในเว็บเป็นของเว็บนั้นเอง</li>
+    <li><strong>ไม่ขอ<span class="together">ข้อมูล</span><span class="together">ส่วนตัว</span></strong>ไม่อ่านตำแหน่ง <span class="together">รายชื่อ</span> รูป หรือ SMS</li>
   </ul>
-  <p class="muted">Android 8 ถึง 14 ลงแอปได้ แต่บนจอรถจะมีแค่รายการเพลง ชื่อ JN-PLAY Audio ไม่มีเว็บและวิดีโอ</p>
 </section>
 
-<section class="wrap narrow" id="install">
-  <h2>วิธีติดตั้ง</h2>
-  <p class="muted">ตั้งค่าครั้งเดียว ครั้งต่อไปอัปเดตจากในแอปได้เลย <a href="guide/#install">ดูภาพทุกขั้น</a></p>
-  <ol class="steps">
-    <li><h3>โหลดแล้วเปิดไฟล์</h3><p class="muted">ถ้ามือถือถาม ให้อนุญาตเบราว์เซอร์ที่ใช้โหลดติดตั้งแอปได้ มือถือ Samsung ต้องปิด “ตัวบล็อกอัตโนมัติ” ก่อน <a href="help/#samsung">ดูวิธี</a></p></li>
-    <li><h3>เปิดโหมดนักพัฒนาของ Android Auto</h3><p class="muted">ในการตั้งค่ามือถือ ค้นหา “Android Auto” แล้วเปิดเข้าไป เลื่อนลงล่างสุดแตะ “เวอร์ชัน” จากนั้นแตะ “ข้อมูลเวอร์ชันและสิทธิ์” <span class="together">10 ครั้ง</span> อ่านคำเตือนของ Google แล้วแตะ “ตกลง”</p></li>
-    <li><h3>เปิด “แหล่งที่มาที่ไม่รู้จัก”</h3><p class="muted">แตะ ⋮ มุมขวาบน เลือก “การตั้งค่าสำหรับนักพัฒนา” เลื่อนลงแล้วติ๊ก “แหล่งที่มาที่ไม่รู้จัก” (Unknown sources)</p></li>
-    <li><h3>ต่อกับรถ</h3><p class="muted">จอดรถ เปิดเมนูแอปบนจอรถ แล้วแตะ JN-PLAY Drive ถ้ายังไม่เห็นไอคอน <a href="help/#icon">ดูตรงนี้</a></p></li>
-  </ol>
-</section>
-
-<section class="wrap narrow" id="pro">
-  <h2>ใช้ฟรี หรือเปิด Pro</h2>
-  <div class="card" style="margin-top:22px">
-    <table>
-      <thead><tr><th></th><th>ฟรี</th><th>Pro</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">เปิดเว็บบนจอรถ</th><td data-minutes>จำกัดเวลาต่อวัน</td><td>ไม่จำกัด</td></tr>
-        <tr><th scope="row">เว็บที่ปักหมุดได้</th><td>5 เว็บ</td><td>ไม่จำกัด</td></tr>
-        <tr><th scope="row">วิดีโอและเพลงในคลังของคุณ</th><td>ได้</td><td>ได้</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="prices" data-open hidden>
-    <div class="card">รายสัปดาห์<strong data-price="weekly"></strong><span class="muted">ใช้ได้ 7 วัน</span></div>
-    <div class="card">รายเดือน<strong data-price="monthly"></strong><span class="muted">ใช้ได้ 30 วัน</span></div>
-    <div class="card">ตลอดชีพ<strong data-price="lifetime"></strong><span class="muted">จ่ายครั้งเดียว</span></div>
-  </div>
-  <p data-open hidden>เปิดแอปที่หน้า Pro เลือกแพ็กเกจ สแกนจ่าย แล้วส่งสลิปมาในแชต เราตรวจแล้วส่งโค้ดปลดล็อกให้ ไม่มีการตัดเงินอัตโนมัติ</p>
-  <p class="muted" data-closed hidden>Pro ยังไม่เปิดขาย ตอนนี้ใช้แบบฟรีได้เลย</p>
-</section>
-
-<section class="wrap narrow">
-  <h2>คำถามที่พบบ่อย</h2>
-    <div class="list">
-  <details><summary>ดูตอนรถวิ่งได้ไหม</summary><div><p>ไม่ได้ พอรถเคลื่อน Android Auto จะปิดภาพเอง เหลือแต่เสียง จอดรถแล้วเปิดดูต่อได้</p></div></details>
-  <details><summary>ดู Netflix หรือ Disney+ ได้ไหม</summary><div><p>เรายังไม่รับประกัน เว็บที่ล็อกลิขสิทธิ์วิดีโออาจขึ้นจอดำหรือไม่ยอมเล่นบนจอรถ ลองกับบัญชีของคุณในช่วงใช้ฟรีก่อนได้</p></div></details>
-  <details><summary>ทำไมไม่มีใน Play Store</summary><div><p>ตอนนี้ Google เปิดให้แอปที่ใช้ตอนจอดขึ้น Android Auto ได้เฉพาะหมวดเกม เบราว์เซอร์และแอปวิดีโอยังไม่ได้ เราจึงให้โหลดจากเว็บนี้แทน และมือถือของคุณจะจัด JN-PLAY Drive ไว้ในหมวดเกมด้วยเหตุผลเดียวกัน</p></div></details>
-  <details><summary>ไฟล์ปลอดภัยไหม</summary><div><p>แอปไม่ขอสิทธิ์อ่าน SMS รายชื่อ รูป หรือตำแหน่งของคุณ และไม่มีโฆษณา โหลดจากเว็บนี้เท่านั้น เพราะไฟล์ที่ส่งต่อกันมาอาจถูกแก้</p><p hidden>รหัสตรวจไฟล์ (SHA-256) ของเวอร์ชันล่าสุด<br><code data-sha></code></p></div></details>
-  <details><summary>เปลี่ยนมือถือแล้ว Pro หายไหม</summary><div><p>โค้ดผูกกับมือถือเครื่องเดิม ส่งรหัสลูกค้าของเครื่องใหม่มาพร้อมข้อความที่เราเคยส่งโค้ดให้ เราจะย้ายสิทธิ์ที่เหลือให้</p></div></details>
+<section id="show">
+  <div class="wrap">
+    <div class="head mid"><h2>จอเดิมในรถ <em class="together">ทำได้มากกว่าแผนที่</em></h2></div>
+    <div class="tabs" role="tablist" aria-label="เลือกเรื่องที่อยากดู" hidden>
+      <button role="tab" id="t-video" aria-controls="p-video" aria-selected="true">ดูวิดีโอ</button>
+      <button role="tab" id="t-home" aria-controls="p-home" aria-selected="false" tabindex="-1">เว็บประจำ</button>
+      <button role="tab" id="t-type" aria-controls="p-type" aria-selected="false" tabindex="-1">พิมพ์ไทย</button>
+      <button role="tab" id="t-own" aria-controls="p-own" aria-selected="false" tabindex="-1">คลังของคุณ</button>
     </div>
-  <p style="margin-top:20px"><a href="help/">ดูวิธีแก้ปัญหาทั้งหมด</a></p>
+    <div class="panes">
+      <figure id="p-video" class="on"><div class="device"><img src="img/car-video.webp" width="1600" height="900" loading="lazy" alt="วิดีโอ YouTube กำลังเล่นบนจอรถ"></div><figcaption><strong>ดู<span class="together">เต็มจอ</span> หรือย่อเป็น<span class="together">จอเล็ก</span></strong>ย่อแล้วเลือกเรื่องต่อไปได้ โดยวิดีโอยังเล่นอยู่</figcaption></figure>
+      <figure id="p-home"><div class="device"><img src="img/car-home.webp" width="1600" height="900" loading="lazy" alt="หน้าบริการบนจอรถ มี YouTube TikTok Twitch Kick CH3Plus และ TrueID TV"></div><figcaption><strong>เว็บประจำอยู่<span class="together">หน้าแรก</span></strong>แตะครั้งเดียวเปิด<span class="together">ได้เลย</span> ปักหมุดเว็บที่ใช้บ่อย หรือเพิ่มเว็บของคุณเองก็ได้</figcaption></figure>
+      <figure id="p-type"><div class="device"><img src="img/car-keyboard.webp" width="1600" height="900" loading="lazy" alt="แป้นพิมพ์ภาษาไทยบนจอรถ"></div><figcaption><strong>พิมพ์ไทย<span class="together">บนจอรถ</span></strong>ค้นหาวิดีโอหรือกรอก<span class="together">ข้อมูล</span>ในเว็บได้ โดย<span class="together">ไม่ต้อง</span>หยิบ<span class="together">มือถือ</span></figcaption></figure>
+      <figure id="p-own"><div class="device"><img src="img/car-library.webp" width="1600" height="900" loading="lazy" alt="คลังวิดีโอและเพลงบนจอรถ"></div><figcaption><strong>เปิดไฟล์และ<span class="together">เพลย์ลิสต์</span>ของคุณ</strong>วิดีโอ เพลง และลิงก์ที่เพิ่มไว้ใน<span class="together">มือถือ</span> ขึ้นมาให้เลือก<span class="together">บนจอรถ</span>เอง</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head"><h2>ช่วงที่ต้องรอในรถ <em class="together">ก็มีอะไรดู</em></h2></div>
+    <div class="trio slide">
+      <article class="card rise"><div class="scene"><img src="img/charge.webp" width="800" height="600" loading="lazy" alt=""></div><h3>ชาร์จรถ</h3><p>รอแบตขึ้นทีละครึ่งชั่วโมง ดูจบได้สักตอน</p></article>
+      <article class="card rise"><div class="scene"><img src="img/pickup.webp" width="800" height="600" loading="lazy" alt=""></div><h3>รอรับคนในบ้าน</h3><p>ไปถึงก่อนเวลา จอดเปิดข่าวหรือไลฟ์ที่ตามอยู่</p></article>
+      <article class="card rise"><div class="scene"><img src="img/camp.webp" width="800" height="600" loading="lazy" alt=""></div><h3>กางเต็นท์ข้างรถ</h3><p>ใช้เน็ตจาก<span class="together">มือถือ</span> เปิดหนังดูกันก่อนนอน</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="wrap">
+    <div class="head"><h2>เริ่มใช้ใน <em class="together">3 ขั้น</em></h2><p><span class="together">ตั้งค่า</span>ครั้งเดียว ครั้งต่อไปอัปเดตจากในแอป<span class="together">ได้เลย</span></p></div>
+    <ol class="trio steps">
+      <li class="card rise"><div class="scene"><img src="img/step-install.webp" width="800" height="600" loading="lazy" alt=""></div><h3>โหลดแล้ว<span class="together">ติดตั้ง</span></h3><p>เปิดไฟล์ APK ใน<span class="together">มือถือ</span> ถ้าเครื่องถาม ให้อนุญาตเบราว์เซอร์ที่ใช้โหลด <span class="together">มือถือ</span> Samsung ต้องปิด “<span class="together">ตัวบล็อกอัตโนมัติ</span>” ก่อน <a href="help/#samsung">ดูวิธี</a></p></li>
+      <li class="card rise"><div class="scene"><img src="img/step-setup.webp" width="800" height="600" loading="lazy" alt=""></div><h3><span class="together">ตั้งค่า</span> Android Auto</h3><p>แตะ “<span class="together">ข้อมูล</span>เวอร์ชันและสิทธิ์” <span class="together">10 ครั้ง</span> เพื่อเปิดเมนู<span class="together">นักพัฒนา</span> แล้วติ๊ก “<span class="together">แหล่งที่มา</span>ที่<span class="together">ไม่รู้จัก</span>” <a href="guide/#auto">ดูภาพทุกขั้น</a></p></li>
+      <li class="card rise"><div class="scene"><img src="img/step-connect.webp" width="800" height="600" loading="lazy" alt=""></div><h3>ต่อกับรถ</h3><p><span class="together">จอดรถ</span> เปิดเมนูแอป<span class="together">บนจอรถ</span> แล้วแตะ JN-PLAY Drive ใช้ได้ทั้งแบบสายและ<span class="together">ไร้สาย</span> <a href="help/#icon"><span class="together">ไม่เห็น</span>ไอคอน</a></p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="learn">
+  <div class="wrap">
+    <div class="head"><h2>ดูเป็นวิดีโอ <em class="together">แล้วทำตาม</em></h2><p><span class="together">ไม่มี</span>เสียง อ่านคำบรรยายในภาพ<span class="together">ได้เลย</span></p></div>
+    <div class="lessons slide">
+      <a href="guide/#install"><span class="pic"><img src="img/learn-install.webp" width="720" height="640" loading="lazy" alt=""></span><strong><span class="together">ติดตั้ง</span>และ<span class="together">ตั้งค่า</span><span class="together">ครั้งแรก</span></strong><small>1:16 นาที</small></a>
+      <a href="guide/#car"><span class="pic"><img src="img/learn-car.webp" width="720" height="640" loading="lazy" alt=""></span><strong>ใช้งาน<span class="together">บนจอรถ</span></strong><small>1:07 นาที</small></a>
+      <a href="guide/#add"><span class="pic"><img src="img/learn-add.webp" width="720" height="640" loading="lazy" alt=""></span><strong>เพิ่มวิดีโอ เพลง และเว็บ</strong><small>43 วินาที</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="band pink" id="check">
+  <div class="wrap half">
+    <div class="head"><h2><span class="together">มือถือ</span>กับรถของคุณ <em class="together">ใช้ได้ไหม</em></h2><p>ตอบ 2 ข้อ รู้ก่อนโหลด</p></div>
+    <div class="card">
+      <form class="check" hidden>
+        <fieldset><legend><span class="together">มือถือ</span>ของคุณ</legend><div class="choices">
+          <label><input type="radio" name="phone" value="new"><span>Android 15 ขึ้นไป</span></label>
+          <label><input type="radio" name="phone" value="old"><span>Android 8 ถึง 14</span></label>
+          <label><input type="radio" name="phone" value="apple"><span>iPhone</span></label>
+          <label><input type="radio" name="phone" value="ask"><span><span class="together">ไม่แน่ใจ</span></span></label></div></fieldset>
+        <fieldset><legend>รถหรือจอใช้ Android Auto ได้ไหม</legend><div class="choices">
+          <label><input type="radio" name="car" value="yes"><span>ใช้ได้</span></label>
+          <label><input type="radio" name="car" value="no"><span><span class="together">ไม่ได้</span></span></label>
+          <label><input type="radio" name="car" value="ask"><span><span class="together">ไม่แน่ใจ</span></span></label></div></fieldset>
+        <div class="answer" aria-live="polite"><p class="muted">เลือกให้ครบ 2 ข้อ แล้วคำตอบจะขึ้นตรงนี้</p></div>
+      </form>
+      <ul class="checks">
+        <li><span class="together">มือถือ</span>เป็น Android 15 ขึ้นไป ดูได้ที่ <span class="together">การตั้งค่า</span> → เกี่ยวกับโทรศัพท์</li>
+        <li>รถหรือจอรองรับ Android Auto ใช้ได้ทั้งแบบต่อสายและ<span class="together">ไร้สาย</span></li>
+        <li><span class="together">มือถือ</span>มี Google Play และแอป Android Auto รุ่นล่าสุด</li>
+        <li>Android 8 ถึง 14 ลงแอปได้ แต่<span class="together">บนจอรถ</span>จะมีแค่รายการเพลง ชื่อ JN-PLAY Audio</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="calm half">
+      <div><h2><span class="together">รถวิ่ง</span>เมื่อไหร่ <em class="together">ภาพปิดเอง</em></h2>
+        <p style="margin-top:16px" class="lead">Android Auto ปิดภาพให้ทันทีที่รถเคลื่อน เหลือเสียงให้ฟังต่อ เปลี่ยนเพลงด้วยปุ่มบน<span class="together">พวงมาลัย</span>ได้ จอดแล้วค่อยเปิดกลับมาดู</p>
+        <p class="muted">เราไม่ทำปุ่มข้ามส่วนนี้ เพราะตอนขับ สายตาควรอยู่บนถนน</p></div>
+      <img src="img/drive.webp" width="800" height="600" loading="lazy" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="pro">
+  <div class="wrap">
+    <div class="head mid"><h2>ใช้ฟรีก่อน <em class="together">ชอบแล้วค่อยเปิด Pro</em></h2></div>
+    <div class="plans">
+      <div class="card"><p class="word">ใช้ได้ตอนนี้</p><h3>ฟรี</h3>
+        <ul class="ticks"><li>เปิดเว็บและวิดีโอ<span class="together">บนจอรถ</span> <b>วันละ <span data-minutes>60</span> นาที</b></li><li>ปักหมุดเว็บได้ <b>5 เว็บ</b></li><li>เปิดวิดีโอและเพลงในคลังของคุณ</li></ul></div>
+      <div class="card pro"><p class="word" data-closed>ยังไม่เปิดขาย</p><p class="word" data-open hidden><span class="together">ไม่มี</span>การตัดเงินอัตโนมัติ</p><h3>Pro</h3>
+        <ul class="ticks"><li>เปิดเว็บและวิดีโอ<span class="together">บนจอรถ</span> <b><span class="together">ไม่จำกัดเวลา</span></b></li><li>ปักหมุดเว็บได้ <b><span class="together">ไม่จำกัด</span></b></li><li>เปิดวิดีโอและเพลงในคลังของคุณ</li></ul></div>
+    </div>
+    <div class="prices" data-open hidden>
+      <div class="card">รายสัปดาห์<strong data-price="weekly"></strong><span class="muted">ใช้ได้ 7 วัน</span></div>
+      <div class="card">รายเดือน<strong data-price="monthly"></strong><span class="muted">ใช้ได้ 30 วัน</span></div>
+      <div class="card">ตลอดชีพ<strong data-price="lifetime"></strong><span class="muted">จ่ายครั้งเดียว</span></div>
+    </div>
+    <p class="after" data-open hidden>เปิดแอปที่หน้า Pro เลือกแพ็กเกจ สแกนจ่าย แล้วส่งสลิปมาใน<span class="together">แชต</span> เราตรวจแล้วส่งโค้ด<span class="together">ปลดล็อก</span>ให้ <span class="together">ไม่มี</span>การตัดเงินอัตโนมัติ</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap asked">
+    <div class="head"><h2>ถามกันบ่อย</h2><p>ติดปัญหาตอน<span class="together">ติดตั้ง</span>หรือ<span class="together">บนจอรถ</span> มีวิธีแก้รวมไว้ให้แล้ว</p><a class="button quiet" href="help/">ดูวิธีแก้ปัญหา</a></div>
+    <div class="list">
+      <details><summary>ดูตอน<span class="together">รถวิ่ง</span>ได้ไหม</summary><div><p><span class="together">ไม่ได้</span> พอรถเคลื่อน Android Auto จะปิดภาพเอง เหลือแต่เสียง <span class="together">จอดรถ</span>แล้วเปิดดูต่อได้</p></div></details>
+      <details><summary>ดู Netflix หรือ Disney+ ได้ไหม</summary><div><p>เรายังไม่รับประกัน เว็บที่ล็อกลิขสิทธิ์วิดีโออาจขึ้นจอดำหรือไม่ยอมเล่น<span class="together">บนจอรถ</span> ลองกับบัญชีของคุณในช่วงใช้ฟรีก่อนได้</p></div></details>
+      <details><summary>ใช้เน็ตของอะไร</summary><div><p>ใช้เน็ตจาก<span class="together">มือถือ</span>ของคุณ วิดีโอใช้เน็ตมากกว่าเพลง ถ้าแพ็กเกจเน็ตมีจำกัด ปรับความละเอียดของวิดีโอในเว็บนั้นลงได้</p></div></details>
+      <details><summary>ทำไม<span class="together">ไม่มี</span>ใน Play Store</summary><div><p>ตอนนี้ Google เปิดให้แอปที่ใช้ตอนจอดขึ้น Android Auto ได้เฉพาะหมวดเกม เบราว์เซอร์และแอปวิดีโอยัง<span class="together">ไม่ได้</span> เราจึงให้โหลดจากเว็บนี้แทน และ<span class="together">มือถือ</span>ของคุณจะจัด JN-PLAY Drive ไว้ในหมวดเกมด้วยเหตุผลเดียวกัน</p></div></details>
+      <details><summary>ไฟล์ปลอดภัยไหม</summary><div><p>แอปไม่ขอสิทธิ์อ่าน SMS <span class="together">รายชื่อ</span> รูป หรือตำแหน่งของคุณ และ<span class="together">ไม่มี</span>โฆษณา โหลดจากเว็บนี้<span class="together">เท่านั้น</span> เพราะไฟล์ที่ส่งต่อกันมาอาจถูกแก้</p><p hidden>รหัสตรวจไฟล์ (SHA-256) ของเวอร์ชันล่าสุด<br><code data-sha></code></p></div></details>
+      <details><summary>เปลี่ยน<span class="together">มือถือ</span>แล้ว Pro หายไหม</summary><div><p>โค้ดผูกกับ<span class="together">มือถือ</span><span class="together">เครื่องเดิม</span> ส่งรหัสลูกค้าของเครื่องใหม่มาพร้อม<span class="together">ข้อความ</span>ที่เราเคยส่งโค้ดให้ เราจะย้ายสิทธิ์ที่เหลือให้</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap">
+    <h2>จอดรอครั้งหน้า <em class="together">ลองเปิดดู</em></h2>
+    <p class="go"><a class="button" data-download href="https://github.com/Jownuer48/jnplay-drive-android/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>ดาวน์โหลด APK</a><a class="more" href="guide/">ดูวิธีติดตั้ง<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+    <img src="img/cinema.webp" width="1400" height="875" loading="lazy" alt="รถสองคันจอดดูหนังกลางแปลงด้วยกัน">
+  </div>
 </section>
 </main>
+<!--foot-->
 <footer><div class="wrap">
-  <nav><a href="help/">ช่วยเหลือ</a><a href="policy/">นโยบายและความเป็นส่วนตัว</a><a data-contact hidden></a></nav>
-  JN-PLAY Drive เป็นแอปอิสระ ไม่ได้เป็นของหรือเกี่ยวข้องกับ Google YouTube หรือบริการอื่นที่เปิดผ่านแอป<br>
-  ภาพยนตร์ในภาพตัวอย่าง: Big Buck Bunny © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
+  <div class="cols">
+    <div><a class="name" href="./"><img src="img/icon.png" alt="" width="42" height="42"><span>JN-PLAY Drive</span></a>
+      <p>เปิดเว็บและดูวิดีโอบนจอ Android Auto ตอนจอดรถ</p></div>
+    <nav aria-label="การใช้งาน"><h2>การใช้งาน</h2><a href="guide/#install">ติดตั้งและตั้งค่า</a><a href="guide/#car">ใช้บนจอรถ</a><a href="guide/#add">เพิ่มวิดีโอ เพลง และเว็บ</a></nav>
+    <nav aria-label="ช่วยเหลือ"><h2>ช่วยเหลือ</h2><a href="help/">แก้ปัญหา</a><a href="contact/">ติดต่อเรา</a><a href="policy/">นโยบายและความเป็นส่วนตัว</a></nav>
+  </div>
+  <p class="fine">JN-PLAY Drive เป็นแอปอิสระ ไม่ได้เป็นของหรือเกี่ยวข้องกับ Google YouTube หรือบริการอื่นที่เปิดผ่านแอป ภาพยนตร์ในภาพและวิดีโอตัวอย่าง: Big Buck Bunny © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
 </div></footer>
-<script src="site.js"></script>
+<!--/foot-->
+<aside class="stay" aria-label="ดาวน์โหลด"><img src="img/icon.png" alt="" width="44" height="44"><p><b>JN-PLAY Drive</b>ใช้ฟรี ไม่ต้องสมัคร</p><a class="button" data-download href="https://github.com/Jownuer48/jnplay-drive-android/releases/latest">โหลด</a></aside>
+<script src="site.js?dfae2a37"></script>
 </body>
 </html>
