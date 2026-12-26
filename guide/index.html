@@ -8,21 +8,21 @@
 <meta property="og:title" content="วิธีติดตั้งและใช้งาน JN-PLAY Drive">
 <meta property="og:description" content="ดูเป็นวิดีโอ หรือทำตามภาพทีละขั้น">
 <meta property="og:image" content="https://jownuer48.github.io/jnplay-drive-android/img/share.jpg">
-<meta name="theme-color" content="#1c5eb0">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#a6d1ff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2350ab">
 <link rel="icon" href="../img/icon.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../glass.css">
 </head>
 <body>
-<div class="sky">
-  <header class="wrap top">
-    <a class="name" href="../"><img src="../img/icon.png" alt="" width="38" height="38">JN-PLAY Drive</a>
-    <nav><a href="../">หน้าแรก</a><a href="../#pro">ราคา</a><a href="../help/">ช่วยเหลือ</a></nav>
-  </header>
-  <div class="wrap guide-head">
+<header class="bar">
+  <a class="name" href="../"><img src="../img/icon.png" alt="" width="38" height="38"><span>JN-PLAY <em>Drive</em></span></a>
+  <nav><a href="../guide/" aria-current="page">วิธีใช้งาน</a><a href="../#pro">ราคา</a><a href="../help/">ช่วยเหลือ</a></nav>
+</header>
+<div class="wrap guide-head">
     <h1>วิธีติดตั้งและใช้งาน</h1>
     <p class="lead">ดูเป็นวิดีโอ หรือทำตามภาพทีละขั้นก็ได้ วิดีโอไม่มีเสียง อ่านคำบรรยายในภาพได้เลย</p>
     <nav class="jump" aria-label="เลือกเรื่อง"><a href="#install">ติดตั้งและตั้งค่า</a><a href="#car">ใช้บนจอรถ</a><a href="#add">เพิ่มวิดีโอ เพลง และเว็บ</a></nav>
-  </div>
 </div>
 <main class="wrap">
 
@@ -31,29 +31,29 @@
   <p class="muted">ทำครั้งเดียว ครั้งต่อไปอัปเดตจากในแอปได้เลย ดูวิดีโอบนจอรถต้องใช้ Android 15 ขึ้นไป</p>
   <div class="lesson">
     <div class="side">
-    <video class="film" controls playsinline preload="none" poster="install.webp" width="1080" height="1920" aria-label="วิดีโอสอนติดตั้งและตั้งค่าครั้งแรก ไม่มีเสียง ขั้นตอนเดียวกับภาพด้านข้าง"><source src="install.mp4" type="video/mp4"></video>
+    <div class="frame"><video class="film" controls playsinline preload="none" poster="install.webp" width="1080" height="1920" aria-label="วิดีโอสอนติดตั้งและตั้งค่าครั้งแรก ไม่มีเสียง ขั้นตอนเดียวกับภาพด้านข้าง"><source src="install.mp4" type="video/mp4"></video></div>
     <a class="button" data-download href="https://github.com/Jownuer48/jnplay-drive-android/releases/latest">ดาวน์โหลด APK</a>
     </div>
     <div>
     <h3 class="group">ติดตั้งแอป</h3>
     <ol class="shots">
       <li><div class="shot"><img src="img/files.webp" width="864" height="800" loading="lazy" alt="ไฟล์ JN-PLAY Drive ในโฟลเดอร์ดาวน์โหลด"><i style="left:6.0%;top:27.5%;width:43.1%;height:60.3%"></i></div><h3>โหลดแล้วเปิดไฟล์</h3><p class="muted">แตะ “ดาวน์โหลด APK” ในเว็บนี้ ถ้าเบราว์เซอร์เตือนเรื่องไฟล์ APK ให้เลือกโหลดต่อ แล้วแตะไฟล์จากแถบแจ้งเตือน หรือเปิดแอป “ไฟล์” เข้าโฟลเดอร์ “ดาวน์โหลด”</p></li>
-      <li><div class="shot"><img src="img/block.webp" width="864" height="800" loading="lazy" alt="หน้าต่างแจ้งว่ายังติดตั้งแอปจากแหล่งนี้ไม่ได้ มีปุ่มการตั้งค่า"><i style="left:73.6%;top:61.6%;width:14.8%;height:10.4%"></i></div><h3>แตะ “การตั้งค่า”</h3><p class="muted">Android ถามแบบนี้แค่ครั้งแรกที่ลงแอปนอก Play Store</p></li>
+      <li><div class="shot"><img src="img/block.webp" width="864" height="800" loading="lazy" alt="หน้าต่างแจ้งว่ายังติดตั้งแอปจากแหล่งนี้ไม่ได้ มีปุ่มการตั้งค่า"><i style="left:73.6%;top:61.6%;width:14.8%;height:10.4%"></i></div><h3>แตะ <span class="together">“การตั้งค่า”</span></h3><p class="muted">Android ถามแบบนี้แค่ครั้งแรกที่ลงแอปนอก Play Store</p></li>
       <li><div class="shot"><img src="img/allow.webp" width="864" height="800" loading="lazy" alt="หน้าติดตั้งแอปที่ไม่รู้จัก มีสวิตช์อนุญาตการติดตั้งจากแหล่งที่มานี้"><i style="left:82.4%;top:60.0%;width:14.8%;height:10.4%"></i></div><h3>เปิดสวิตช์อนุญาต</h3><p class="muted">เปิดแล้วหน้าต่างติดตั้งจะขึ้นมาเอง ถ้าไม่ขึ้นให้กดย้อนกลับ</p></li>
-      <li><div class="shot"><img src="img/install.webp" width="864" height="800" loading="lazy" alt="หน้าต่างถามว่าต้องการติดตั้ง JN-PLAY Drive ไหม"><i style="left:75.5%;top:56.9%;width:14.3%;height:10.4%"></i></div><h3>แตะ “ติดตั้ง”</h3><p class="muted">Samsung ที่ติดตั้งไม่ได้ ให้ปิด “ตัวบล็อกอัตโนมัติ” ก่อน <a href="../help/#samsung">ดูวิธี</a></p></li>
-      <li><div class="shot"><img src="img/scan.webp" width="864" height="800" loading="lazy" alt="หน้าต่าง Google Play Protect ขอแนะนำให้สแกนแอป"><i style="left:11.8%;top:79.7%;width:76.6%;height:10.4%"></i></div><h3>ถ้า Google ขอสแกน แตะ “สแกนแอป”</h3><p class="muted">เป็นการตรวจของ Google Play Protect รอผลสักครู่ แล้วติดตั้งต่อตามที่จอบอก</p></li>
-      <li><div class="shot"><img src="img/done.webp" width="864" height="800" loading="lazy" alt="หน้าต่างแจ้งว่าติดตั้งแอปแล้ว"><i style="left:76.4%;top:56.7%;width:12.8%;height:10.4%"></i></div><h3>แตะ “เปิด”</h3><p class="muted">แอปพร้อมแล้ว เหลือตั้งค่า Android Auto อีกครั้งเดียว</p></li>
+      <li><div class="shot"><img src="img/install.webp" width="864" height="800" loading="lazy" alt="หน้าต่างถามว่าต้องการติดตั้ง JN-PLAY Drive ไหม"><i style="left:75.5%;top:56.9%;width:14.3%;height:10.4%"></i></div><h3>แตะ <span class="together">“ติดตั้ง”</span></h3><p class="muted">Samsung ที่ติดตั้งไม่ได้ ให้ปิด “ตัวบล็อกอัตโนมัติ” ก่อน <a href="../help/#samsung">ดูวิธี</a></p></li>
+      <li><div class="shot"><img src="img/scan.webp" width="864" height="800" loading="lazy" alt="หน้าต่าง Google Play Protect ขอแนะนำให้สแกนแอป"><i style="left:11.8%;top:79.7%;width:76.6%;height:10.4%"></i></div><h3>ถ้า Google ขอสแกน แตะ <span class="together">“สแกนแอป”</span></h3><p class="muted">เป็นการตรวจของ Google Play Protect รอผลสักครู่ แล้วติดตั้งต่อตามที่จอบอก</p></li>
+      <li><div class="shot"><img src="img/done.webp" width="864" height="800" loading="lazy" alt="หน้าต่างแจ้งว่าติดตั้งแอปแล้ว"><i style="left:76.4%;top:56.7%;width:12.8%;height:10.4%"></i></div><h3>แตะ <span class="together">“เปิด”</span></h3><p class="muted">แอปพร้อมแล้ว เหลือตั้งค่า Android Auto อีกครั้งเดียว</p></li>
     </ol>
     <h3 class="group" id="auto">ตั้งค่า Android Auto</h3>
     <ol class="shots">
       <li><div class="shot"><img src="img/aaopen.webp" width="864" height="800" loading="lazy" alt="แท็บดูในรถของ JN-PLAY Drive"><i style="left:4.1%;top:36.8%;width:92.0%;height:14.0%"></i></div><h3>เปิดการตั้งค่า Android Auto</h3><p class="muted">ในแอป JN-PLAY Drive ไปที่ “ดูในรถ” แล้วแตะ “เปิดการตั้งค่า Android Auto”</p></li>
-      <li><div class="shot"><img src="img/version.webp" width="864" height="800" loading="lazy" alt="ท้ายหน้าการตั้งค่า Android Auto มีแถวเวอร์ชัน"><i style="left:2.2%;top:79.6%;width:51.8%;height:12.2%"></i></div><h3>เลื่อนลงล่างสุด แตะ “เวอร์ชัน”</h3><p class="muted">อยู่ใต้หัวข้อ “เกี่ยวกับ”</p></li>
-      <li><div class="shot"><img src="img/ten.webp" width="864" height="800" loading="lazy" alt="แถวข้อมูลเวอร์ชันและสิทธิ์"><i style="left:2.2%;top:79.6%;width:51.8%;height:12.2%"></i><b style="left:2.2%;bottom:22.9%">10 ครั้ง</b></div><h3>แตะ “ข้อมูลเวอร์ชันและสิทธิ์” <span class='together'>10 ครั้ง</span></h3><p class="muted">แตะที่เดิมต่อกันไปเรื่อยๆ จนมีหน้าต่างขึ้นมา</p></li>
-      <li><div class="shot"><img src="img/notice.webp" width="864" height="800" loading="lazy" alt="คำเตือนของ Google ก่อนเปิดการตั้งค่าสำหรับการพัฒนา"><i style="left:70.4%;top:76.5%;width:15.2%;height:10.4%"></i></div><h3>อ่านคำเตือนของ Google แล้วแตะ “ตกลง”</h3><p class="muted">เมนูนี้ Google ทำไว้ให้นักพัฒนาทดสอบแอป ใครไม่สบายใจแตะ “ยกเลิก” ได้ แต่ไอคอนอาจไม่ขึ้นบนจอรถ</p></li>
-      <li><div class="shot"><img src="img/menu.webp" width="864" height="800" loading="lazy" alt="เมนูมุมขวาบนของการตั้งค่า Android Auto"><i style="left:38.3%;top:28.4%;width:60.6%;height:12.2%"></i></div><h3>แตะ ⋮ เลือก “การตั้งค่าสำหรับนักพัฒนา”</h3><p class="muted">ปุ่ม ⋮ อยู่มุมขวาบน</p></li>
-      <li><div class="shot"><img src="img/unknown.webp" width="864" height="800" loading="lazy" alt="แถวแหล่งที่มาที่ไม่รู้จัก ในการตั้งค่าสำหรับนักพัฒนา"><i style="left:1.3%;top:55.7%;width:97.4%;height:13.2%"></i></div><h3>ติ๊ก “แหล่งที่มาที่ไม่รู้จัก”</h3><p class="muted">อยู่ค่อนไปทางล่าง ติ๊กแล้ว Android Auto จะยอมแสดงแอปที่ไม่ได้มาจาก Play Store</p></li>
+      <li><div class="shot"><img src="img/version.webp" width="864" height="800" loading="lazy" alt="ท้ายหน้าการตั้งค่า Android Auto มีแถวเวอร์ชัน"><i style="left:2.2%;top:79.6%;width:51.8%;height:12.2%"></i></div><h3>เลื่อนลงล่างสุด แตะ <span class="together">“เวอร์ชัน”</span></h3><p class="muted">อยู่ใต้หัวข้อ “เกี่ยวกับ”</p></li>
+      <li><div class="shot"><img src="img/ten.webp" width="864" height="800" loading="lazy" alt="แถวข้อมูลเวอร์ชันและสิทธิ์"><i style="left:2.2%;top:79.6%;width:51.8%;height:12.2%"></i><b style="left:2.2%;bottom:22.9%">10 ครั้ง</b></div><h3>แตะ <span class="together">“ข้อมูลเวอร์ชันและสิทธิ์”</span> <span class='together'>10 ครั้ง</span></h3><p class="muted">แตะที่เดิมต่อกันไปเรื่อยๆ จนมีหน้าต่างขึ้นมา</p></li>
+      <li><div class="shot"><img src="img/notice.webp" width="864" height="800" loading="lazy" alt="คำเตือนของ Google ก่อนเปิดการตั้งค่าสำหรับการพัฒนา"><i style="left:70.4%;top:76.5%;width:15.2%;height:10.4%"></i></div><h3>อ่านคำเตือนของ Google แล้วแตะ <span class="together">“ตกลง”</span></h3><p class="muted">เมนูนี้ Google ทำไว้ให้นักพัฒนาทดสอบแอป ใครไม่สบายใจแตะ “ยกเลิก” ได้ แต่ไอคอนอาจไม่ขึ้นบนจอรถ</p></li>
+      <li><div class="shot"><img src="img/menu.webp" width="864" height="800" loading="lazy" alt="เมนูมุมขวาบนของการตั้งค่า Android Auto"><i style="left:38.3%;top:28.4%;width:60.6%;height:12.2%"></i></div><h3>แตะ ⋮ เลือก <span class="together">“การตั้งค่าสำหรับนักพัฒนา”</span></h3><p class="muted">ปุ่ม ⋮ อยู่มุมขวาบน</p></li>
+      <li><div class="shot"><img src="img/unknown.webp" width="864" height="800" loading="lazy" alt="แถวแหล่งที่มาที่ไม่รู้จัก ในการตั้งค่าสำหรับนักพัฒนา"><i style="left:1.3%;top:55.7%;width:97.4%;height:13.2%"></i></div><h3>ติ๊ก <span class="together">“แหล่งที่มาที่ไม่รู้จัก”</span></h3><p class="muted">อยู่ค่อนไปทางล่าง ติ๊กแล้ว Android Auto จะยอมแสดงแอปที่ไม่ได้มาจาก Play Store</p></li>
       <li><div class="shot"><img src="img/carmenu.webp" width="864" height="800" loading="lazy" alt="ไอคอน JN-PLAY Drive ในเมนูแอปบนจอรถ"><i style="left:34.9%;top:15.6%;width:30.3%;height:25.8%"></i></div><h3>ต่อกับรถ แล้วแตะ JN-PLAY Drive</h3><p class="muted">จอดรถก่อน แล้วเปิดเมนูแอปบนจอรถ ถ้าต่ออยู่แล้วให้ถอดแล้วต่อใหม่หนึ่งครั้ง</p></li>
-      <li><div class="shot"><img src="img/launcher.webp" width="864" height="800" loading="lazy" alt="หน้าปรับแต่ง Launcher มีช่องติ๊กหน้า JN-PLAY Drive"><i style="left:3.7%;top:43.6%;width:92.6%;height:13.2%"></i></div><h3>ไม่เห็นไอคอน เปิด “ปรับแต่ง Launcher”</h3><p class="muted">อยู่ในการตั้งค่า Android Auto ดูว่าติ๊ก JN-PLAY Drive ไว้ <a href="../help/#icon">วิธีแก้อื่นๆ</a></p></li>
+      <li><div class="shot"><img src="img/launcher.webp" width="864" height="800" loading="lazy" alt="หน้าปรับแต่ง Launcher มีช่องติ๊กหน้า JN-PLAY Drive"><i style="left:3.7%;top:43.6%;width:92.6%;height:13.2%"></i></div><h3>ไม่เห็นไอคอน เปิด <span class="together">“ปรับแต่ง Launcher”</span></h3><p class="muted">อยู่ในการตั้งค่า Android Auto ดูว่าติ๊ก JN-PLAY Drive ไว้ <a href="../help/#icon">วิธีแก้อื่นๆ</a></p></li>
     </ol>
     </div>
   </div>
@@ -64,11 +64,11 @@
   <p class="muted">จอดรถให้เรียบร้อยก่อนเปิดดูทุกครั้ง</p>
   <div class="lesson">
     <div class="side">
-    <video class="film" controls playsinline preload="none" poster="car.webp" width="1080" height="1350" aria-label="วิดีโอสอนใช้งานบนจอรถ ไม่มีเสียง ขั้นตอนเดียวกับภาพด้านข้าง"><source src="car.mp4" type="video/mp4"></video>
+    <div class="frame"><video class="film" controls playsinline preload="none" poster="car.webp" width="1080" height="1350" aria-label="วิดีโอสอนใช้งานบนจอรถ ไม่มีเสียง ขั้นตอนเดียวกับภาพด้านข้าง"><source src="car.mp4" type="video/mp4"></video></div>
     </div>
     <div>
     <ol class="shots">
-      <li><div class="shot"><img src="img/carnotice.webp" width="864" height="800" loading="lazy" alt="ข้อความเพื่อความปลอดภัยบนจอรถ"><i style="left:12.0%;top:54.3%;width:76.0%;height:8.1%"></i></div><h3>แตะ “รับทราบ”</h3><p class="muted">ขึ้นทุกครั้งที่เปิดแอปบนจอรถ เพื่อเตือนให้ดูเฉพาะตอนจอด</p></li>
+      <li><div class="shot"><img src="img/carnotice.webp" width="864" height="800" loading="lazy" alt="ข้อความเพื่อความปลอดภัยบนจอรถ"><i style="left:12.0%;top:54.3%;width:76.0%;height:8.1%"></i></div><h3>แตะ <span class="together">“รับทราบ”</span></h3><p class="muted">ขึ้นทุกครั้งที่เปิดแอปบนจอรถ เพื่อเตือนให้ดูเฉพาะตอนจอด</p></li>
       <li><div class="shot"><img src="img/carhome.webp" width="864" height="800" loading="lazy" alt="หน้าบริการบนจอรถ"><i style="left:4.5%;top:31.9%;width:28.3%;height:31.3%"></i></div><h3>แตะบริการที่อยากดู</h3><p class="muted">มี YouTube, TikTok, ทีวีสด และเว็บที่คุณเพิ่มเอง เลื่อนขึ้นลงได้เหมือนบนมือถือ</p></li>
       <li><div class="shot"><img src="img/caryoutube.webp" width="864" height="800" loading="lazy" alt="หน้า YouTube บนจอรถ"><i style="left:38.9%;top:23.0%;width:10.3%;height:10.5%"></i></div><h3>แตะแว่นขยาย แล้วแตะช่องค้นหา</h3><p class="muted">แป้นพิมพ์จะขึ้นมาเองทุกครั้งที่แตะช่องพิมพ์</p></li>
       <li><div class="shot"><img src="img/cartyped.webp" width="864" height="800" loading="lazy" alt="แป้นพิมพ์ภาษาไทยบนจอรถ"><i style="left:83.5%;top:49.5%;width:10.0%;height:8.1%"></i></div><h3>พิมพ์ไทยหรืออังกฤษก็ได้</h3><p class="muted">แตะ EN เพื่อสลับภาษา พิมพ์เสร็จแล้วแตะแว่นขยายสีฟ้า</p></li>
@@ -87,11 +87,11 @@
   <p class="muted">เตรียมไว้ในมือถือก่อนขึ้นรถ แล้วเปิดจากจอรถได้เลย</p>
   <div class="lesson">
     <div class="side">
-    <video class="film" controls playsinline preload="none" poster="add.webp" width="1080" height="1920" aria-label="วิดีโอสอนเพิ่มวิดีโอ เพลง และเว็บ ไม่มีเสียง ขั้นตอนเดียวกับภาพด้านข้าง"><source src="add.mp4" type="video/mp4"></video>
+    <div class="frame"><video class="film" controls playsinline preload="none" poster="add.webp" width="1080" height="1920" aria-label="วิดีโอสอนเพิ่มวิดีโอ เพลง และเว็บ ไม่มีเสียง ขั้นตอนเดียวกับภาพด้านข้าง"><source src="add.mp4" type="video/mp4"></video></div>
     </div>
     <div>
     <ol class="shots">
-      <li><div class="shot"><img src="img/addfile.webp" width="864" height="800" loading="lazy" alt="หน้าคลังสื่อในแอปบนมือถือ"><i style="left:3.9%;top:37.2%;width:44.4%;height:27.6%"></i></div><h3>แตะ “เลือกไฟล์วิดีโอ”</h3><p class="muted">เลือกได้ทั้งวิดีโอและเพลง ถ้าถ่ายเองด้วยมือถือ แตะ “เลือกจากรูปภาพ”</p></li>
+      <li><div class="shot"><img src="img/addfile.webp" width="864" height="800" loading="lazy" alt="หน้าคลังสื่อในแอปบนมือถือ"><i style="left:3.9%;top:37.2%;width:44.4%;height:27.6%"></i></div><h3>แตะ <span class="together">“เลือกไฟล์วิดีโอ”</span></h3><p class="muted">เลือกได้ทั้งวิดีโอและเพลง ถ้าถ่ายเองด้วยมือถือ แตะ “เลือกจากรูปภาพ”</p></li>
       <li><div class="shot"><img src="img/addpick.webp" width="864" height="800" loading="lazy" alt="หน้าเลือกไฟล์ เลือกไว้ 2 รายการ"><i style="left:74.6%;top:1.0%;width:13.9%;height:12.2%"></i></div><h3>เลือกทีเดียวหลายไฟล์</h3><p class="muted">กดค้างที่ไฟล์แรก แตะไฟล์อื่นต่อ แล้วแตะ “เลือก”</p></li>
       <li><div class="shot"><img src="img/addlist.webp" width="864" height="800" loading="lazy" alt="หน้าต่างเพิ่ม URL ของ M3U"><i style="left:68.3%;top:77.2%;width:14.8%;height:10.6%"></i></div><h3>วางลิงก์ M3U</h3><p class="muted">แตะ “เพิ่ม URL ของ M3U” วางลิงก์เพลย์ลิสต์ที่คุณมีสิทธิ์ใช้ แล้วแตะ “นำเข้า”</p></li>
       <li><div class="shot"><img src="img/addweb.webp" width="864" height="800" loading="lazy" alt="หน้าบริการทั้งหมดบนมือถือ"><i style="left:73.7%;top:12.8%;width:9.8%;height:10.6%"></i></div><h3>เพิ่มเว็บที่ชอบ</h3><p class="muted">ไปที่ “เบราว์เซอร์” แตะ “จัดการ” แล้วแตะ +</p></li>

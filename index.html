@@ -9,24 +9,27 @@
 <meta property="og:description" content="ดูวิดีโอและเปิดเว็บบนจอรถ Android Auto ตอนจอดรถ">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://jownuer48.github.io/jnplay-drive-android/img/share.jpg">
-<meta name="theme-color" content="#1c5eb0">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#a6d1ff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2350ab">
 <link rel="icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="glass.css">
 </head>
 <body>
-<div class="sky">
-  <header class="wrap top">
-    <a class="name" href="./"><img src="img/icon.png" alt="" width="38" height="38">JN-PLAY Drive</a>
-    <nav><a href="guide/">วิธีใช้งาน</a><a href="#pro">ราคา</a><a href="help/">ช่วยเหลือ</a></nav>
-  </header>
-  <div class="wrap hero">
-    <h1>ดูวิดีโอและเปิดเว็บบนจอ Android Auto ตอนจอดรถ</h1>
-    <p class="lead">เปิด YouTube ทีวีสด และเว็บที่ใช้ประจำบนจอรถได้เลย พอรถออกตัว Android Auto จะปิดภาพให้เอง ส่วนเสียงฟังต่อได้</p>
+<header class="bar">
+  <a class="name" href="./"><img src="img/icon.png" alt="" width="38" height="38"><span>JN-PLAY <em>Drive</em></span></a>
+  <nav><a href="guide/">วิธีใช้งาน</a><a href="#pro">ราคา</a><a href="help/">ช่วยเหลือ</a></nav>
+</header>
+<div class="wrap hero">
+  <div class="app"><img src="img/icon.png" alt="" width="92" height="92"><span>JN-PLAY <em>Drive</em></span></div>
+  <h1>ดูวิดีโอและเปิดเว็บ<span class="together">บนจอ Android Auto</span> <span class="together">ตอนจอดรถ</span></h1>
+  <p class="lead">เปิด YouTube ทีวีสด และเว็บที่ใช้ประจำบนจอรถได้เลย พอรถออกตัว Android Auto จะปิดภาพให้เอง ส่วนเสียงฟังต่อได้</p>
+  <div class="go">
     <a class="button" data-download href="https://github.com/Jownuer48/jnplay-drive-android/releases/latest">ดาวน์โหลด APK</a>
-    <p class="facts"><span data-version></span><br>ดูเว็บและวิดีโอบนจอรถได้กับ Android 15 ขึ้นไป</p>
     <a class="button clear" href="guide/">ดูวิดีโอสอนติดตั้งและใช้งาน</a>
-    <div class="screen"><img src="img/car-video.webp" width="1600" height="912" alt="หน้าจอรถเปิดวิดีโอ YouTube ในแอป JN-PLAY Drive"></div>
   </div>
+  <p class="facts"><span data-version></span><br>ดูเว็บและวิดีโอบนจอรถได้กับ Android 15 ขึ้นไป</p>
+  <div class="screen"><img src="img/car-video.webp" width="1600" height="912" alt="หน้าจอรถเปิดวิดีโอ YouTube ในแอป JN-PLAY Drive"></div>
 </div>
 <main>
 <div class="wrap after-hero">
@@ -99,11 +102,13 @@
 
 <section class="wrap narrow">
   <h2>คำถามที่พบบ่อย</h2>
+    <div class="list">
   <details><summary>ดูตอนรถวิ่งได้ไหม</summary><div><p>ไม่ได้ พอรถเคลื่อน Android Auto จะปิดภาพเอง เหลือแต่เสียง จอดรถแล้วเปิดดูต่อได้</p></div></details>
   <details><summary>ดู Netflix หรือ Disney+ ได้ไหม</summary><div><p>เรายังไม่รับประกัน เว็บที่ล็อกลิขสิทธิ์วิดีโออาจขึ้นจอดำหรือไม่ยอมเล่นบนจอรถ ลองกับบัญชีของคุณในช่วงใช้ฟรีก่อนได้</p></div></details>
   <details><summary>ทำไมไม่มีใน Play Store</summary><div><p>ตอนนี้ Google เปิดให้แอปที่ใช้ตอนจอดขึ้น Android Auto ได้เฉพาะหมวดเกม เบราว์เซอร์และแอปวิดีโอยังไม่ได้ เราจึงให้โหลดจากเว็บนี้แทน และมือถือของคุณจะจัด JN-PLAY Drive ไว้ในหมวดเกมด้วยเหตุผลเดียวกัน</p></div></details>
   <details><summary>ไฟล์ปลอดภัยไหม</summary><div><p>แอปไม่ขอสิทธิ์อ่าน SMS รายชื่อ รูป หรือตำแหน่งของคุณ และไม่มีโฆษณา โหลดจากเว็บนี้เท่านั้น เพราะไฟล์ที่ส่งต่อกันมาอาจถูกแก้</p><p hidden>รหัสตรวจไฟล์ (SHA-256) ของเวอร์ชันล่าสุด<br><code data-sha></code></p></div></details>
   <details><summary>เปลี่ยนมือถือแล้ว Pro หายไหม</summary><div><p>โค้ดผูกกับมือถือเครื่องเดิม ส่งรหัสลูกค้าของเครื่องใหม่มาพร้อมข้อความที่เราเคยส่งโค้ดให้ เราจะย้ายสิทธิ์ที่เหลือให้</p></div></details>
+    </div>
   <p style="margin-top:20px"><a href="help/">ดูวิธีแก้ปัญหาทั้งหมด</a></p>
 </section>
 </main>

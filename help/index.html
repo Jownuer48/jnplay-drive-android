@@ -5,31 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ช่วยเหลือ · JN-PLAY Drive</title>
 <meta name="description" content="วิธีแก้ปัญหา JN-PLAY Drive ติดตั้งไม่ได้ ไม่เห็นไอคอนบนจอรถ ไม่มีเสียง และเรื่องโค้ด Pro">
-<meta name="theme-color" content="#1c5eb0">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#a6d1ff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2350ab">
 <link rel="icon" href="../img/icon.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../glass.css">
 </head>
 <body>
-<div class="sky"><header class="wrap top">
-  <a class="name" href="../"><img src="../img/icon.png" alt="" width="38" height="38">JN-PLAY Drive</a>
-  <nav><a href="../">หน้าแรก</a><a href="../guide/">วิธีใช้งาน</a><a href="../#pro">ราคา</a></nav>
-</header></div>
+<header class="bar">
+  <a class="name" href="../"><img src="../img/icon.png" alt="" width="38" height="38"><span>JN-PLAY <em>Drive</em></span></a>
+  <nav><a href="../guide/">วิธีใช้งาน</a><a href="../#pro">ราคา</a><a href="../help/" aria-current="page">ช่วยเหลือ</a></nav>
+</header>
 <main class="wrap narrow page">
   <h1>ติดปัญหาตรงไหน</h1>
   <p class="muted">ยังไม่เคยตั้งค่า <a href="../guide/">ดูวิดีโอและภาพทีละขั้น</a> ก่อนได้</p>
 
   <section>
     <h2>ติดตั้งไม่ได้</h2>
+    <div class="list">
     <details><summary>มือถือถามเรื่องแอปที่ไม่รู้จัก</summary><div><p>เป็นคำถามปกติของ Android เวลาลงแอปที่ไม่ได้มาจาก Play Store แตะ “การตั้งค่า” ในหน้าต่างนั้น เปิดสวิตช์ให้เบราว์เซอร์ที่คุณใช้โหลด แล้วกดย้อนกลับมาติดตั้งต่อ</p><p>ถ้าแตะลิงก์จาก LINE หรือ Facebook แล้วโหลดไม่ได้ ให้เปิดเว็บนี้ใน Chrome แทน</p></div></details>
     <details id="samsung"><summary>Samsung</summary><div><p>Samsung เปิด “ตัวบล็อกอัตโนมัติ” (Auto Blocker) มาให้ตั้งแต่แรก ซึ่งจะกันทุกแอปที่ไม่ได้มาจากร้านค้า</p><ol><li>เปิด การตั้งค่า → ความปลอดภัยและความเป็นส่วนตัว → ตัวบล็อกอัตโนมัติ</li><li>ปิดสวิตช์</li><li>ติดตั้ง JN-PLAY Drive</li><li>เปิดสวิตช์กลับเหมือนเดิม เวลาอัปเดตครั้งหน้าค่อยปิดอีกครั้ง</li></ol></div></details>
     <details><summary>Xiaomi, Redmi และ POCO</summary><div><p>ตอนติดตั้ง เครื่องจะสแกนไฟล์แล้วขึ้นหน้าเตือนหนึ่งครั้ง เลื่อนลงแล้วเลือกติดตั้งต่อ ถ้าปุ่มยังกดไม่ได้ ให้รอตัวเลขนับถอยหลังจนครบ</p></div></details>
     <details><summary>OPPO, realme, OnePlus และ vivo</summary><div><p>เครื่องอาจขอรหัสล็อกหน้าจอหรือรหัสบัญชีของเครื่องก่อนลงแอปนอกร้านค้า ใส่แล้วติดตั้งต่อได้ รหัสนี้อยู่ในเครื่องคุณ เราไม่เห็น</p></div></details>
     <details><summary>Huawei</summary><div><p>Huawei รุ่นที่ไม่มีบริการของ Google ใช้ Android Auto ไม่ได้ จึงเปิด JN-PLAY Drive บนจอรถไม่ได้ ถ้ารุ่นของคุณมี Google Play ให้ทำตามวิธีติดตั้งปกติ</p></div></details>
     <details><summary>ขึ้นว่า “ไม่ได้ติดตั้งแอป”</summary><div><ul><li>เช็กว่ามีพื้นที่ว่างเหลือ แล้วลองโหลดไฟล์ใหม่อีกครั้ง</li><li>ถ้าเคยลงไฟล์จากที่อื่น ให้ลบแอปนั้นก่อน เพราะไฟล์ที่ไม่ใช่ของเราจะอัปเดตทับกันไม่ได้</li><li>มือถือต้องเป็น Android 8 ขึ้นไป</li></ul></div></details>
+    </div>
   </section>
 
   <section>
     <h2>ใช้บนจอรถ</h2>
+    <div class="list">
     <details id="icon"><summary>ไม่เห็นไอคอน JN-PLAY Drive บนจอรถ</summary><div><ol><li>เช็กว่ามือถือเป็น Android 15 ขึ้นไป ต่ำกว่านี้ จอรถจะมีแค่ JN-PLAY Audio สำหรับฟังเพลง</li><li>เช็กว่าติ๊ก “แหล่งที่มาที่ไม่รู้จัก” ใน “การตั้งค่าสำหรับนักพัฒนา” ของ Android Auto แล้ว <a href="../guide/#auto">ดูภาพ</a></li><li>ในการตั้งค่า Android Auto เปิด “ปรับแต่ง Launcher” แล้วติ๊ก JN-PLAY Drive</li><li>ถอดสายหรือตัดการเชื่อมต่อ แล้วต่อใหม่ตอนจอดรถ</li><li>ถ้ายังไม่ขึ้น อัปเดตแอป Android Auto แล้วรีสตาร์ทมือถือหนึ่งครั้ง</li></ol><p>ในแอปมีหน้า “ดูในรถ” ที่เช็กเรื่องเหล่านี้ให้ และมีปุ่มพาไปเปิดการตั้งค่า</p></div></details>
     <details><summary>แตะไอคอนแล้วเปิดไม่ได้ หรือภาพหายไป</summary><div><p>Android Auto เปิดแอปนี้ได้เฉพาะตอนจอดรถ เข้าเกียร์ P หรือดึงเบรกมือแล้วลองใหม่ ถ้าออกรถอยู่ ภาพจะหายเองและเสียงเล่นต่อ จอดแล้วเปิดกลับมาดูต่อได้</p></div></details>
     <details><summary>แตะปุ่มแถวบนสุดแล้วไม่ติด</summary><div><p>ตอนเพิ่งเปิดแอป Android Auto จะโชว์แถบของตัวเองทับแถวบนสุดราว 5 วินาที รอให้แถบหายก่อนแล้วแตะใหม่</p></div></details>
@@ -37,20 +42,25 @@
     <details><summary>มีภาพแต่ไม่มีเสียง</summary><div><ul><li>เพิ่มเสียงที่รถ แล้วเช็กว่ารถเลือกแหล่งเสียงเป็น Android Auto</li><li>แตะวิดีโอหนึ่งครั้ง บางเว็บปิดเสียงไว้จนกว่าจะแตะ</li><li>ปิดแอปเพลงอื่นที่กำลังเล่นอยู่</li></ul></div></details>
     <details><summary>เว็บขึ้นจอดำหรือไม่ยอมเล่น</summary><div><p>เว็บที่ล็อกลิขสิทธิ์วิดีโอ เช่น Netflix และ Disney+ อาจเล่นบนจอรถไม่ได้ ถ้าเป็นเว็บทั่วไป แตะโหลดใหม่ หรือลองเปิดเว็บเดียวกันในหน้าเบราว์เซอร์บนมือถือก่อน ถ้าไม่ได้ทั้งสองที่ แปลว่าเว็บนั้นไม่รองรับ</p></div></details>
     <details><summary>ตัวหนังสือเล็กหรือใหญ่เกินไป</summary><div><p>เปิดแอปบนมือถือ ไปที่ ตั้งค่า → ขนาด UI แล้วปรับแถว “บนจอรถ” จอรถเปลี่ยนตามทันที</p></div></details>
+    </div>
   </section>
 
   <section>
     <h2>Pro และการโอนเงิน</h2>
+    <div class="list">
     <details><summary>โอนแล้วต้องทำอะไรต่อ</summary><div><p>ในแอปที่หน้า Pro แตะปุ่มส่งสลิป แอปจะคัดลอกรหัสลูกค้าของคุณให้ วางข้อความนั้นในแชตพร้อมรูปสลิป เราตรวจแล้วจะส่งโค้ดกลับไปในแชตเดียวกัน</p></div></details>
     <details><summary>แตะลิงก์ในแชตแล้วแอปไม่เปิด</summary><div><p>คัดลอกข้อความที่เราส่งให้ทั้งหมด เปิดแอป ไปที่หน้า Pro ช่อง “มีโค้ดแล้ว?” แตะ “วาง” แล้วแตะ “ปลดล็อก Pro” ไม่ต้องตัดเอาเฉพาะโค้ด แอปหาให้เอง</p></div></details>
     <details><summary>ขึ้นว่าโค้ดเป็นของมือถือเครื่องอื่น</summary><div><p>โค้ดหนึ่งใบใช้ได้กับมือถือเครื่องเดียว ถ้าเปลี่ยนเครื่องหรือล้างเครื่องใหม่ รหัสลูกค้าจะเปลี่ยน ส่งรหัสใหม่มาในแชตเดิม เราย้ายสิทธิ์ที่เหลือให้</p></div></details>
     <details><summary>ต่ออายุก่อนหมดได้ไหม</summary><div><p>ได้ วันที่เหลืออยู่จะบวกต่อให้ ไม่หาย</p></div></details>
+    </div>
   </section>
 
   <section>
     <h2>อัปเดตและลบแอป</h2>
+    <div class="list">
     <details><summary>อัปเดตยังไง</summary><div><p>พอมีเวอร์ชันใหม่ แอปจะขึ้นการ์ดให้แตะ “อัปเดตเลย” ครั้งแรก Android จะให้เปิดสวิตช์อนุญาต เปิดแล้วกดย้อนกลับ แอปจะอัปเดตต่อให้เอง ข้อมูลและ Pro อยู่ครบ</p><p>หรือโหลดไฟล์ใหม่จาก<a href="../">หน้าแรก</a>แล้วติดตั้งทับก็ได้</p></div></details>
     <details><summary>ลบแอปแล้ว Pro อยู่ไหม</summary><div><p>ลงใหม่ในเครื่องเดิมแล้วใช้โค้ดเดิมได้ เก็บข้อความในแชตไว้</p></div></details>
+    </div>
   </section>
 
   <section data-reach hidden>
