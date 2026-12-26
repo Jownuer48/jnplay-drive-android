@@ -1,13 +1,13 @@
 {
-  "versionCode": 4,
-  "versionName": "2.0.0",
+  "versionCode": 5,
+  "versionName": "2.0.1",
   "minSdk": 26,
-  "url": "https://github.com/Jownuer48/jnplay-drive-android/releases/download/v2.0.0/JN-PLAY-Drive-2.0.0.apk",
-  "size": 4393267,
-  "sha256": "fbda28fb9800ae184ee7370996c78936539bc9f294723da580ba4c123537f3f5",
+  "url": "https://github.com/Jownuer48/jnplay-drive-android/releases/download/v2.0.1/JN-PLAY-Drive-2.0.1.apk",
+  "size": 4545931,
+  "sha256": "e36c74c62d2270f30f8b6c0610996d28380f9337719f83e84f080e5955930bfe",
   "notes": {
-    "th": "รุ่นแรกสำหรับ Android Auto เปิดเว็บและดูวิดีโอบนจอรถตอนจอด ฟังเพลงจากคลังต่อได้ตอนรถวิ่ง",
-    "en": "The first version for Android Auto: websites and video on the car screen while parked, and your own music while driving."
+    "th": "เพิ่มตัวเช็กเวลาแอปไม่ขึ้นบนจอรถ อยู่ในหน้า “ดูในรถ” และแก้ภาพสอนที่ชี้ผิดช่อง",
+    "en": "Watch in Car can now find out why the app does not show in the car. One picture in the guide pointed at the wrong box and is corrected."
   },
   "revoked": []
 }

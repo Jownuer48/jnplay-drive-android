@@ -35,6 +35,9 @@ info("pay.json").then(pay => {
   all("copy").forEach(b => { b.onclick = async () => { await navigator.clipboard.writeText(email); b.textContent = "คัดลอกแล้ว"; }; });
 }).catch(() => all("failed").forEach(e => { e.hidden = false; }));
 
+// A message to fill in, ready for the chat. Where a page may not copy by itself, the words are marked instead.
+all("take").forEach(b => { const words = document.getElementById(b.dataset.take); b.hidden = false; b.onclick = () => navigator.clipboard.writeText(words.textContent).then(() => { b.textContent = "คัดลอกแล้ว"; }, () => getSelection().selectAllChildren(words)); });
+
 if (all("minutes").length) get(SHARED).then(c => { if (c.browsingMinutes > 0) all("minutes").forEach(e => { e.textContent = c.browsingMinutes; }); }).catch(() => {});
 
 // The small browsers inside Facebook, Instagram and LINE often cannot save a file.
@@ -69,9 +72,10 @@ if (check) {
     else if (phone === "ask") say("", "ดูเวอร์ชันก่อน", "เปิด การตั้งค่า → เกี่ยวกับโทรศัพท์ แล้วดูเลขเวอร์ชัน Android บางรุ่นอยู่ในข้อมูลซอฟต์แวร์");
     else if (!phone || !car) { if (phone || car) { box.className = "answer"; box.innerHTML = `<p class="muted">เหลืออีกข้อเดียว</p>`; } }
     else if (car === "no") say("near", "ต้องมี Android Auto ก่อน", "แอปนี้ขึ้นจอรถผ่าน Android Auto อย่างเดียว ถ้าเปลี่ยนจอใหม่ ให้เลือกจอที่รองรับ");
-    else if (phone === "old") say("near", "ฟังเพลงบนจอรถได้ แต่ยังดูวิดีโอไม่ได้", "บนจอรถจะมีแค่ JN-PLAY Audio สำหรับเพลงในคลังของคุณ ถ้ามือถืออัปเดตเป็น Android 15 ได้ ก็เปิดเว็บและวิดีโอได้");
-    else if (car === "ask") say("", "มือถือพร้อมแล้ว เหลือเช็กรถ", "ตอนจอดรถ เสียบสาย USB จากมือถือเข้ารถ ถ้ามีหน้าจอ Android Auto ขึ้นมา แปลว่าใช้ได้", load());
-    else say("good", "ใช้ได้ครบ ทั้งเว็บและวิดีโอ", "โหลดแล้วตั้งค่าครั้งเดียว ต่อกับรถได้เลย", load());
+    else if (phone === "old") say("near", "ฟังเพลงบนจอรถได้ แต่ยังดูวิดีโอไม่ได้", "บนจอรถจะมีแค่ JN-PLAY Audio สำหรับเพลงในคลังของคุณ" + (car === "knob" ? "" : " ถ้ามือถืออัปเดตเป็น Android 15 ได้ ก็เปิดเว็บและวิดีโอได้"));
+    else if (car === "knob") say("near", "จอที่แตะไม่ได้ ยังเปิดแอปนี้ไม่ได้", "Android Auto ให้ใช้แอปตอนจอดเฉพาะจอสัมผัส จอที่ใช้แค่ปุ่มหมุนหรือทัชแพดจะไม่มีไอคอน แต่ยังเปิดเพลงในคลังจากมือถือ แล้วฟังผ่านลำโพงรถได้");
+    else if (car === "ask") say("", "มือถือพร้อมแล้ว เหลือเช็กรถ", "ตอนจอดรถ เสียบสาย USB จากมือถือเข้ารถ ถ้ามีหน้าจอ Android Auto ขึ้นมาและแตะบนจอได้ แปลว่าน่าจะใช้ได้", load());
+    else say("good", "น่าจะใช้ได้ครบ ทั้งเว็บและวิดีโอ", "ดูให้แน่ใจก่อนได้ ถ้าบนจอรถมีไอคอน GameSnacks เกมของ Google แปลว่ารถรองรับแอปที่ใช้ตอนจอด", load());
   };
   check.onchange = answer; check.onsubmit = e => e.preventDefault(); check.hidden = false; check.nextElementSibling.hidden = true;
   const pick = value => { if (check.querySelector("[name=phone]:checked")) return; const input = check.querySelector(`[value=${value}]`); input.checked = true; answer(); };

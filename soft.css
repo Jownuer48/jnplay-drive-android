@@ -125,7 +125,16 @@ code { overflow-wrap: anywhere; padding: 2px 7px; border-radius: 8px; background
 .group { margin: 0 0 20px; font-size: 1.34rem; } .shots + .group { margin-top: 48px; } .shots { counter-reset: n; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 34px 26px; } .shots h3 { margin: 18px 4px 4px; } .shots h3::before { counter-increment: n; content: counter(n) ". "; color: var(--blue); } .shots p { margin: 0 4px; }
 .shot { position: relative; } .shot img { width: 100%; border-radius: 26px; box-shadow: var(--card); } .shot i { position: absolute; border: 3px solid #f0719a; border-radius: 16px; box-shadow: 0 0 0 3px rgba(255, 255, 255, .8); } .shot i::after { content: ""; position: absolute; inset: -7px; border-radius: 20px; border: 3px solid rgba(240, 113, 154, .55); animation: blink 1.8s ease-in-out infinite; } .shot b { position: absolute; padding: 3px 14px 4px; border-radius: 99px; background: #c23f6c; color: #fff; font: 500 1rem/1.5 var(--head); } @keyframes blink { 50% { opacity: 0; } }
 
-@media (max-width: 1080px) { .quick { grid-template-columns: 1fr 1fr; } }
+/* The app does not show up in the car: what you see, then what to do */
+.pick { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 30px; } .pick a { padding: 8px 8px 18px; border-radius: 28px; background: var(--white); box-shadow: var(--card); color: var(--ink); font: 500 1.1rem/1.5 var(--head); text-decoration: none; transition: transform .25s; } .pick a > span { display: block; margin: 14px 12px 0; } .top .pick img { max-width: none; margin: 0; border-radius: 21px; }
+@media (hover: hover) { .pick a:hover { transform: translateY(-4px); } }
+.path { counter-reset: p; list-style: none; margin: 0; padding: 0; } .path > li { position: relative; padding: 0 0 20px 50px; } .path > li:last-child { padding-bottom: 0; } .path > li::before { counter-increment: p; content: counter(p); position: absolute; left: 0; top: -1px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(#3f80ba, #2b6499); color: #fff; font: 600 1.04rem/1 var(--head); }
+.path.big > li { padding: 0 0 52px 62px; } .path.big > li::before { width: 42px; height: 42px; font-size: 1.2rem; } .path.big h3 { font-size: 1.42rem; padding-top: 3px; margin-bottom: 8px; } .path.big > li > p { max-width: 760px; } .path .shots { margin-top: 22px; }
+h4 { margin: 0; font: 600 1.16rem/1.5 var(--head); color: var(--ink); } .plain h4 { margin: 18px 4px 4px; }
+.two { display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: clamp(22px, 3vw, 44px); align-items: start; } .two .muted { margin: 22px 0 0; } .path .two { margin-top: 22px; } .two .card ul { margin: 0; padding-left: 1.2em; list-style: disc; } .two .card li { margin: .4em 0; }
+pre { margin: 0 0 22px; padding: 18px 22px; border-radius: 20px; background: var(--ice); color: var(--ink); font: inherit; line-height: 1.9; white-space: pre-wrap; } #ask .muted { margin: 0; }
+
+@media (max-width: 1080px) { .quick { grid-template-columns: 1fr 1fr; } .two .ways { grid-template-columns: 1fr; } }
 /* Between phone and computer the words stand above the car */
 @media (max-width: 999px) {
   .hero { display: flex; flex-direction: column; height: auto; } .words h1, .words .lead { max-width: 640px; } .words h1 { font-size: clamp(2.2rem, 6.6vw, 3.4rem); } .view { order: 1; position: relative; inset: auto; width: 100%; margin-top: -19vw; -webkit-mask: linear-gradient(transparent 6%, #000 40%); mask: linear-gradient(transparent 6%, #000 40%); } .note { right: var(--side); }
@@ -133,6 +142,8 @@ code { overflow-wrap: anywhere; padding: 2px 7px; border-radius: 8px; background
   .lesson { grid-template-columns: 1fr; } .side { position: static; max-width: 420px; width: 100%; margin-inline: auto; }
 }
 @media (max-width: 819px) {
+  .pick { grid-template-columns: 1fr 1fr; gap: 12px; } .pick a { padding: 6px 6px 14px; border-radius: 22px; font-size: 1rem; line-height: 1.45; } .pick a > span { margin: 11px 8px 0; } .top .pick img { border-radius: 17px; }
+  .two { grid-template-columns: 1fr; } .two > .shot { max-width: 420px; } .path.big > li { padding: 0 0 44px; } .path.big > li > h3 { min-height: 42px; padding: 4px 0 0 54px; }
   .trio, .lessons { grid-template-columns: 1fr; } .stay { display: flex; } body:has(.stay) footer { padding-bottom: calc(118px + env(safe-area-inset-bottom)); }
   /* Swiped sideways instead of one below the other */
   .slide { display: flex; gap: 14px; margin-inline: calc(-1 * var(--side)); padding: 2px var(--side) 44px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--side); scrollbar-width: none; } .slide::-webkit-scrollbar { display: none; } .slide > * { flex: 0 0 min(84%, 400px); scroll-snap-align: start; } .slide .rise { animation: none !important; }
